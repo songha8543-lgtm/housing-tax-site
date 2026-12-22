@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# 내부 개발 파일은 검색에 노출하지 않습니다 (netlify.toml 에서 404로도 차단)
+# 내부 개발 파일은 검색에 노출하지 않습니다 (공개 GitHub Pages 배포 대상에서 제외)
 Disallow: /tests/
 Disallow: /scripts/
 Disallow: /README.md

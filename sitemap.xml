@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 사이트 주소: https://tax.songha85.com — 이 파일은 scripts/guides-manifest.json 을 기준으로 scripts/sync-guides.mjs 가 생성합니다. 직접 수정하지 마세요. -->
+<!-- 사이트 주소: https://tax.songha85.com — GitHub Pages로 배포되는 하우징택스 전체 페이지 목록입니다. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tax.songha85.com/</loc>

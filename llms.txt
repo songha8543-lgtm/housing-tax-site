@@ -36,8 +36,8 @@
 - [하우징택스 홈](https://tax.songha85.com/): 도구 3개 카드와 사이트 개요, 세 도구의 연결 구조, 가이드 4편으로 가는 길잡이 페이지입니다.
 - [가이드 전체 보기](https://tax.songha85.com/guides/): 양도소득세·보유세·전월세 해설 가이드를 최근 발행순으로 모은 목록입니다. 각 글의 법령 확인일과 해당 계산기 바로가기를 함께 보여 줍니다.
 - [사이트 소개](https://tax.songha85.com/about.html): 운영 원칙, 콘텐츠 제작 방식, 한계와 면책, 운영자 정보(운영자: 하우징택스 운영팀).
-- [개인정보처리방침](https://tax.songha85.com/privacy.html): 계산 입력값을 수집하지 않으며, 문의 폼으로 받는 이름·회신 이메일·문의 내용의 수집 목적과 보유 기간, 제3자 광고(Google AdSense) 쿠키 고지를 포함합니다.
-- [문의](https://tax.songha85.com/contact.html): 오류 제보와 문의를 받는 폼(Netlify Forms)과 응답 안내.
+- [개인정보처리방침](https://tax.songha85.com/privacy.html): 계산 입력값을 수집하지 않으며, 사이트 내 문의 수집 폼을 두지 않고 문의·오류 제보를 GitHub Issues로 받는다는 안내와 제3자 광고(Google AdSense) 쿠키 고지를 포함합니다.
+- [문의](https://tax.songha85.com/contact.html): 오류 제보와 문의를 GitHub 저장소 Issues(https://github.com/songha8543-lgtm/housing-tax-site/issues)로 받는 방법과 응답 안내.
 - [사이트맵](https://tax.songha85.com/sitemap.xml): 전체 페이지 목록.
 
 ## 수집·인용 시 유의
