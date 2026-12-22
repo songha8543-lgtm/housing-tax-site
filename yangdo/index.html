@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양도 시점 비교기 — 2027·2028·2029년 양도소득세 비교 | 하우징택스</title>
+<meta name="description" content="같은 집을 2027년·2028년·2029년에 팔 때 양도소득세와 지방소득세가 각각 얼마인지 나란히 비교합니다. 2026년 12월 2일 국회를 통과한 장기거주 소득공제·기본공제 2,500만 원·다주택 중과 완화 개정안을 반영한 참고용 모의 계산입니다.">
+<link rel="canonical" href="https://tax.songha85.com/yangdo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="양도 시점 비교기 — 2027·2028·2029년 양도소득세 비교">
+<meta property="og:description" content="2026-12-02 국회 통과 개정안 기준 추정. 2027·2028·2029년 양도 시 양도소득세와 지방소득세를 한 화면에서 비교합니다.">
+<meta property="og:url" content="https://tax.songha85.com/yangdo/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "양도 시점 비교기",
+  "url": "https://tax.songha85.com/yangdo/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "웹 브라우저",
+  "inLanguage": "ko",
+  "description": "취득가액·필요경비·예상 양도가액과 보유·거주기간, 세대 주택 수를 입력하면 2027·2028·2029년에 양도할 때의 양도소득세와 지방소득세를 나란히 비교합니다. 2026년 12월 2일 국회를 통과한 개정안과 2026년 현행 법령을 반영한 참고용 모의 계산입니다.",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "featureList": [
+    "2027·2028·2029년 양도 시 양도소득세·지방소득세 나란히 비교",
+    "장기보유특별공제에서 거주기간 중심 장기거주 소득공제로의 전환 반영",
+    "1세대 1주택 기본공제 2,500만 원 요건 반영",
+    "조정대상지역 다주택 중과 가산세율 반영",
+    "고령 1주택자 이주 감면(2027년 50%·2028년 30%) 반영",
+    "입력값은 브라우저 안에서만 계산되고 서버로 전송·저장되지 않음"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "하우징택스 운영팀",
+    "url": "https://tax.songha85.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "2027년에 팔면 세금이 가장 적은가요?", "acceptedAnswer": {"@type": "Answer", "text": "같은 보유·거주 기간을 기준으로 비교하면 2027년이 가장 낮거나 같고, 2028년·2029년 순으로 세액이 같거나 커집니다. 2028·2029년으로 갈수록 보유기간 공제 비중이 줄어 2029년에는 보유기간 공제가 사라지고, 조정대상지역 다주택 중과 가산은 5·10%p → 10·15%p → 20·30%p로 커지며, 공제 한도도 없음 → 20억 → 10억 원으로 줄어듭니다. 고령 1주택자 이주 감면도 2027년 50%·2028년 30%로 줄다가 2029년에는 없어집니다. 다만 매도를 늦추면 그만큼 보유·거주 기간이 늘어 공제율이 올라갈 수 있으므로, 같은 조건을 이 페이지의 계산기에 넣어 세 시점을 직접 비교해 보시기 바랍니다."}},
+    {"@type": "Question", "name": "12억 원 이하 1세대 1주택인데 세액이 0원으로 나옵니다.", "acceptedAnswer": {"@type": "Answer", "text": "1세대 1주택 비과세 요건을 충족하고 양도가액이 12억 원 이하이면 양도소득세가 과세되지 않습니다(소득세법 제89조 제1항 제3호). 이 경우 세 시점 모두 0원이 표시되는 것이 정상입니다."}},
+    {"@type": "Question", "name": "12억 원을 넘는 고가주택은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "1세대 1주택 비과세 요건을 갖춘 고가주택은 전체 양도차익이 아니라 (양도가액 − 12억 원) ÷ 양도가액 비율에 해당하는 양도차익만 과세합니다. 장기보유특별공제액도 같은 비율을 곱합니다(소득세법 제95조 제3항, 시행령 제160조)."}},
+    {"@type": "Question", "name": "다주택자인데 조정대상지역이 아니면 중과가 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "조정대상지역이 아니면 다주택 중과 가산세율이 적용되지 않습니다. 다만 공제는 1세대 1주택 공제표가 아니라 그 밖의 주택 공제율(2027년 보유기간별 6~30%, 2028년 보유·거주 중 높은 것, 2029년 거주 4~30%)이 적용됩니다."}},
+    {"@type": "Question", "name": "2029년부터는 왜 거주기간만 반영되나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 12월 2일 국회를 통과한 소득세법 개정안은 주택의 장기보유특별공제를 거주기간 기준의 장기거주 소득공제로 전환합니다. 2029년 1월 1일 이후 양도분부터는 1세대 1주택은 거주 연 8%(2년 16% ~ 10년 이상 80%), 그 밖의 주택은 거주 4~30%만 적용되고 보유기간 공제는 없습니다."}},
+    {"@type": "Question", "name": "기본공제 2,500만 원은 아무나 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 1세대 1주택으로서 보유기간 중 거주기간이 10년 이상이고 양도가액이 30억 원 이하인 경우에만 연 2,500만 원이 적용됩니다(소득세법 제103조 제1항 단서, 2027년 1월 1일 이후 양도분). 대통령령으로 정하는 특수관계인에게 양도하는 경우는 제외되고 공동·분할 양도 등은 별도 산정 규정이 적용될 수 있습니다. 요건을 갖추지 못하면 종전처럼 연 250만 원입니다."}},
+    {"@type": "Question", "name": "고령 1주택자 이주 감면(2027년 50%)은 어떤 제도인가요?", "acceptedAnswer": {"@type": "Answer", "text": "수도권 주택을 2027년 또는 2028년에 양도하고 수도권 밖으로 이주하는 60세 이상 1세대 1주택자에게 양도소득세를 감면하는 조세특례제한법 제71조의3 신설 조항입니다. 2027년 양도분은 50%(한도 5억 원), 2028년 양도분은 30%(한도 3억 원)입니다. 보유기간 중 5년 이상 거주하고 양도일 현재 2년 이상 계속 거주하는 요건을 함께 갖추어야 하며, 요건을 어기면 감면세액을 추징합니다."}},
+    {"@type": "Question", "name": "이 계산기에 반영되지 않은 항목은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "부부 공동명의 지분 안분, 상속·증여 취득가액, 분양권과 조합원입주권, 부담부증여, 여러 감면의 중복 적용, 2년 미만 보유 중과 주택의 비교과세 세부, 지방소득세 감면, 세부담상한 등은 반영하지 않았습니다. 1세대 1주택의 2년 거주요건 예외 등 시행령 위임 사항은 별도 확인이 필요합니다."}}
+  ]
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6178204991283169" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>하우징택스</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="index.html" aria-current="page">양도 시점 비교기</a>
+      <a href="../boyuse/index.html">보유세 3종</a>
+      <a href="../jeonse/index.html">전월세 판정기</a>
+      <a href="../guides/">가이드</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="page-head">
+    <span class="eyebrow">2026-12-22 개정법 공포 · 기존 비교 시나리오</span>
+    <h1>양도 시점 비교기 — 2027년·2028년·2029년에 팔면 양도소득세는 얼마인가</h1>
+    <p class="lead">같은 집, 같은 가격이라고 가정하고 <strong>양도하는 해만 바꾸어</strong> 양도소득세와 지방소득세를 나란히 비교합니다. 2027년까지는 현행 장기보유특별공제가, 2028년부터는 거주 중심의 장기거주 소득공제가 적용되고, 다주택 중과 가산세율도 해마다 달라집니다.</p>
+  </div>
+
+  <div class="notice">
+    <strong>참고용 모의 계산입니다.</strong> <strong>공포 확인:</strong> 2026년 12월 22일 소득세법(제22151호)과 조세특례제한법(제22152호)이 공포되었습니다. 1세대 1주택 기본공제 인상은 2027년 1월 1일 이후 요건을 충족한 양도분부터, 소득세법 제95조 개편은 2028년 1월 1일부터 적용됩니다. 아래 수치는 기존 국회 통과안에 기초한 참고용 시나리오이며 공포 법률 전체 및 시행령과 계산 로직의 대조 검증이 남아 있습니다. 특히 특수관계인 양도, 공동·분할 양도, 중과 완화 대상 및 고령자 이주 감면의 세부 요건은 개별 확인이 필요합니다. <a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=001565" target="_blank" rel="noopener">국가법령정보센터 개정문</a>. 이 화면의 수치는 2026년 12월 2일 국회 본회의를 통과한 소득세법·조세특례제한법 개정안과 2026년 현행 법령을 기준으로 계산한 추정치이며, <strong>법적·세무적 효력이 없습니다.</strong> 공포 법률 및 시행령, 개별 사실관계에 따라 실제 세액은 달라질 수 있습니다. 이 페이지는 특정 시점의 매도를 권유하지 않으며, 매도 시점에 대한 판단은 세무 전문가와 상담하시기 바랍니다.
+  </div>
+
+  <form id="yangdo-form" class="card calc" novalidate>
+    <fieldset>
+      <legend>1. 거래 금액</legend>
+      <div class="field-grid">
+        <div class="field">
+          <label for="acquisitionPrice">취득가액</label>
+          <input type="text" id="acquisitionPrice" name="acquisitionPrice" inputmode="numeric" placeholder="예: 800,000,000" autocomplete="off">
+          <span class="hint" data-money-hint="acquisitionPrice"></span>
+          <span class="hint">실지거래가액. 상속·증여 취득은 이 계산기에서 다루지 않습니다.</span>
+        </div>
+        <div class="field">
+          <label for="expenses">필요경비</label>
+          <input type="text" id="expenses" name="expenses" inputmode="numeric" placeholder="예: 20,000,000" autocomplete="off">
+          <span class="hint" data-money-hint="expenses"></span>
+          <span class="hint">취득세·중개보수·자본적지출 등. 없으면 0 또는 빈칸.</span>
+        </div>
+        <div class="field">
+          <label for="salePrice">예상 양도가액</label>
+          <input type="text" id="salePrice" name="salePrice" inputmode="numeric" placeholder="예: 1,500,000,000" autocomplete="off">
+          <span class="hint" data-money-hint="salePrice"></span>
+          <span class="hint">세 시점 모두 같은 금액으로 가정합니다.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>2. 보유·거주 기간</legend>
+      <div class="field-grid">
+        <div class="field">
+          <label for="holdingYears">보유기간(년)</label>
+          <input type="number" id="holdingYears" name="holdingYears" min="0" max="80" step="1" value="15" inputmode="numeric">
+          <span class="hint">취득일부터 양도일까지. 세 시점 모두 같은 기간으로 가정합니다(양도가 늦어지면 실제로는 늘어납니다).</span>
+        </div>
+        <div class="field">
+          <label for="residenceYears">거주기간(년)</label>
+          <input type="number" id="residenceYears" name="residenceYears" min="0" max="80" step="1" value="5" inputmode="numeric">
+          <span class="hint">보유기간 중 실제 거주한 기간. 보유기간을 넘을 수 없습니다.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>3. 세대·주택 상황</legend>
+      <div class="field-grid">
+        <div class="field">
+          <label for="houseCount">양도일 현재 세대 주택 수</label>
+          <select id="houseCount" name="houseCount">
+            <option value="1">1주택</option>
+            <option value="2">2주택</option>
+            <option value="3">3주택 이상</option>
+          </select>
+          <span class="hint">조합원입주권·분양권은 세지 않습니다.</span>
+        </div>
+        <div class="field">
+          <span class="field-label">조정대상지역 여부</span>
+          <div class="checkline">
+            <input type="checkbox" id="adjustedArea" name="adjustedArea">
+            <label for="adjustedArea">양도 주택이 조정대상지역에 있음
+              <span class="hint">2주택 이상일 때 중과 가산세율 판정에 쓰입니다.</span>
+            </label>
+          </div>
+        </div>
+        <div class="field field--wide">
+          <div class="checkline">
+            <input type="checkbox" id="exemptEligible" name="exemptEligible">
+            <label for="exemptEligible">1세대 1주택 비과세 요건을 충족함(보유 2년 이상 등)
+              <span class="hint">체크하면 양도가액 12억 원 이하일 때 전액 비과세, 12억 원 초과 시 초과분만 과세합니다. 체크하지 않으면 양도차익 전액에 과세하는 보수적인 가정으로 계산합니다.</span>
+            </label>
+          </div>
+        </div>
+        <div class="field">
+          <div class="checkline">
+            <input type="checkbox" id="age60" name="age60">
+            <label for="age60">양도일 현재 만 60세 이상
+              <span class="hint">고령 1주택자 이주 감면(조특법 §71의3)의 연령 요건입니다.</span>
+            </label>
+          </div>
+        </div>
+        <div class="field">
+          <div class="checkline" id="relocation-wrap">
+            <input type="checkbox" id="relocation" name="relocation">
+            <label for="relocation">수도권 주택 → 수도권 밖 이주 예정
+              <span class="hint">보유 중 5년 이상·양도일 현재 2년 이상 계속 거주, 특수관계인 외 양도 요건까지 충족한다고 가정합니다.</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="form-actions">
+      <button type="submit" class="btn">세 시점 비교하기</button>
+      <button type="button" class="btn btn--ghost" id="fill-sample">예제 값 넣어보기</button>
+      <button type="reset" class="btn btn--ghost">초기화</button>
+      <span class="form-error" id="form-error" hidden></span>
+    </div>
+  </form>
+
+  <!-- ===================== 결과 ===================== -->
+  <section class="results" id="yangdo-results" hidden aria-hidden="true" aria-live="polite">
+    <div class="result-top">
+      <h2>시점별 비교 결과</h2>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <small class="muted">기존 국회 통과안 기준 · 공포법 대조 검증 중</small>
+        <button type="button" class="btn btn--ghost" id="copy-result" style="padding:7px 14px;font-size:.85rem">결과 요약 복사</button>
+        <button type="button" class="btn btn--ghost" id="print-result" style="padding:7px 14px;font-size:.85rem">결과 인쇄</button>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite" hidden></span>
+      </div>
+    </div>
+
+    <p class="summary-line" id="summary-line"></p>
+
+    <div class="year-cards" id="year-cards"></div>
+
+    <div class="table-scroll">
+      <table class="data">
+        <caption>항목별 상세 비교 (단위: 원)</caption>
+        <thead>
+          <tr>
+            <th scope="col">항목</th>
+            <th scope="col">2027년 양도</th>
+            <th scope="col">2028년 양도</th>
+            <th scope="col">2029년 양도</th>
+          </tr>
+        </thead>
+        <tbody id="compare-body"></tbody>
+      </table>
+    </div>
+
+    <ul class="calc-notes" id="calc-notes"></ul>
+
+    <div class="notice notice--flat disclaimer">
+      <strong>다시 한 번 확인해 주세요.</strong> 위 금액은 입력한 가정(양도가액·보유기간·거주기간이 세 시점에 동일하다는 전제)에 따른 모의 계산입니다. 실제로는 양도가 늦을수록 보유·거주기간이 늘어나 공제율이 달라지므로, 그 효과를 보려면 기간을 늘려 다시 계산해 보세요. 실제 세액은 양도일의 법령, 취득·양도 시기별 조정대상지역 고시, 거주 사실 입증, 필요경비 인정 범위, 다른 소득과의 합산, 감면 요건에 따라 달라집니다. 법적·세무적 효력이 없으며 매도 권유가 아닙니다.
+    </div>
+
+    <div class="cross-sell">
+      <p class="cross-sell__kicker">이어서 확인해 보세요</p>
+      <div class="cross-grid">
+        <a class="cross-card" href="../boyuse/index.html">
+          <span class="cross-card__tag">보유세 3종</span>
+          <strong>팔지 않고 보유할 때 매년 재산세·종부세·건보료는?</strong>
+          <span class="cross-card__desc">공시가격 하나로 2026년과 2027년의 보유 부담, 피부양자 유지·탈락까지 한 표에 계산합니다.</span>
+          <span class="cross-card__cta">보유세 계산하기 →</span>
+        </a>
+        <a class="cross-card cross-card--guide" href="../guides/yangdo-2027-2029.html">
+          <span class="cross-card__tag">가이드</span>
+          <strong>2027·2028·2029년 양도소득세 개편 총정리</strong>
+          <span class="cross-card__desc">공제율 전환, 기본공제 2,500만 원, 다주택 중과 한시 완화를 표와 사례로 정리했습니다.</span>
+          <span class="cross-card__cta">가이드 읽기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 고유 콘텐츠 ===================== -->
+  <div class="read">
+
+    <h2 id="what-changes">① 2027·2028·2029년, 무엇이 달라지나</h2>
+    <p>양도소득세는 <strong>양도일(원칙적으로 잔금 청산일)</strong>에 적용되는 법령으로 계산합니다. 2026년 12월 2일 국회를 통과한 개정안은 항목별로 시행일이 달라서, 같은 집이라도 2027년에 팔지, 2028년에 팔지, 2029년에 팔지에 따라 공제와 세율이 모두 바뀝니다.</p>
+
+    <div class="table-scroll">
+      <table class="data">
+        <caption>2027·2028·2029년 양도분 비교 (기존 국회 통과안 기준 추정)</caption>
+        <thead>
+          <tr>
+            <th scope="col">항목</th>
+            <th scope="col">2027년 양도</th>
+            <th scope="col">2028년 양도</th>
+            <th scope="col">2029년 양도</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">주택 공제 제도</th>
+            <td>장기보유특별공제(현행)</td>
+            <td>장기거주 소득공제(경과 규정)</td>
+            <td>장기거주 소득공제(거주 단일)</td>
+          </tr>
+          <tr>
+            <th scope="row">1세대 1주택 공제율</th>
+            <td>보유 연 4% + 거주 연 4%<br>(각 최대 40%, 합계 80%)</td>
+            <td>보유 연 2%(최대 20%) + 거주 연 6%(최대 60%)<br>(합계 80%)</td>
+            <td>거주 연 8%<br>(2년 16% ~ 10년 이상 80%)</td>
+          </tr>
+          <tr>
+            <th scope="row">그 밖의 주택 공제율</th>
+            <td>보유 연 2%씩<br>(3년 6% ~ 15년 이상 30%)</td>
+            <td>보유(3~15%)와 거주(4~30%) 중 <strong>높은 것</strong></td>
+            <td>거주만 4~30%</td>
+          </tr>
+          <tr>
+            <th scope="row">공제 한도</th>
+            <td>없음</td>
+            <td>납세자별·주택별 각 20억 원</td>
+            <td>납세자별·주택별 각 10억 원</td>
+          </tr>
+          <tr>
+            <th scope="row">양도소득 기본공제</th>
+            <td>250만 원 → <strong>2,500만 원</strong><br>(1세대 1주택·거주 10년·양도 30억 이하)</td>
+            <td>2,500만 원</td>
+            <td>2,500만 원</td>
+          </tr>
+          <tr>
+            <th scope="row">조정대상지역 다주택 중과</th>
+            <td>2주택 +5%p · 3주택 이상 +10%p</td>
+            <td>2주택 +10%p · 3주택 이상 +15%p</td>
+            <td>2주택 +20%p · 3주택 이상 +30%p<br>(원복)</td>
+          </tr>
+          <tr>
+            <th scope="row">고령 1주택자 이주 감면</th>
+            <td>세액 50%, 한도 5억 원</td>
+            <td>세액 30%, 한도 3억 원</td>
+            <td>없음</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>근거: 소득세법 §95·§103·§104 및 부칙 §1·§11·§13·§14, 조세특례제한법 §71의3 신설안(의안 2223419). 2027년 양도분은 종전 장기보유특별공제와 종전 세율(6~45%)을 그대로 적용합니다.</small></p>
+
+    <h2 id="how-to-calc">② 계산 원리 — 여섯 단계</h2>
+    <p>이 계산기는 국세청이 안내하는 양도소득세 계산 순서를 그대로 따릅니다. 각 단계에서 어느 값이 달라지는지 알면 결과를 스스로 검산할 수 있습니다.</p>
+
+    <ol>
+      <li><strong>양도차익</strong> = 양도가액 − 취득가액 − 필요경비</li>
+      <li><strong>과세대상 양도차익</strong> = 양도차익 × (양도가액 − 12억 원) ÷ 양도가액<br>
+        <small>1세대 1주택 비과세 요건을 갖춘 고가주택에만 적용합니다. 12억 원 이하이면 이 금액이 0이 되어 세금도 0원입니다(소득세법 §89①3, §95③, 시행령 §160①).</small></li>
+      <li><strong>장기거주(장기보유) 소득공제</strong> = 과세대상 양도차익 × 공제율<br>
+        <small>공제율은 1세대 1주택 여부(1주택 + 보유 중 거주 2년 이상), 보유기간, 거주기간, 양도 연도로 정해집니다. 2028년·2029년에는 공제액 한도가 적용됩니다.</small></li>
+      <li><strong>양도소득금액</strong> = ② − ③, <strong>과세표준</strong> = 양도소득금액 − 기본공제</li>
+      <li><strong>산출세액</strong> = 과세표준 × (기본세율 + 중과 가산) − 누진공제<br>
+        <small>중과 대상은 조정대상지역에 있는 2주택 이상 보유 주택으로, 2년 이상 보유한 경우를 전제로 계산합니다. 장기보유·거주 공제는 중과 대상 주택에 적용되지 않습니다(§95④2). 2027·2028년 완화 가산세율이 적용될 주택의 범위는 시행령으로 정해질 예정이라, 이 계산기는 중과 대상 전체에 완화 세율을 적용했습니다.</small></li>
+      <li><strong>총 부담</strong> = (산출세액 − 감면세액) + 지방소득세(양도소득세의 10%)</li>
+    </ol>
+
+    <h3>기본세율 8구간 (소득세법 §55①, 2023년 이후 양도분)</h3>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">과세표준</th><th scope="col">세율</th><th scope="col">누진공제</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">1,400만 원 이하</th><td>6%</td><td>0원</td></tr>
+          <tr><th scope="row">5,000만 원 이하</th><td>15%</td><td>126만 원</td></tr>
+          <tr><th scope="row">8,800만 원 이하</th><td>24%</td><td>576만 원</td></tr>
+          <tr><th scope="row">1억 5,000만 원 이하</th><td>35%</td><td>1,544만 원</td></tr>
+          <tr><th scope="row">3억 원 이하</th><td>38%</td><td>1,994만 원</td></tr>
+          <tr><th scope="row">5억 원 이하</th><td>40%</td><td>2,594만 원</td></tr>
+          <tr><th scope="row">10억 원 이하</th><td>42%</td><td>3,594만 원</td></tr>
+          <tr><th scope="row">10억 원 초과</th><td>45%</td><td>6,594만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>중과 대상 주택은 이 표의 세율에 가산세율을 더하고, 같은 구간의 누진공제를 뺍니다. 보유 2년 미만 주택은 1년 미만 70%·1~2년 60% 단기세율과 기본세율 산출세액 중 큰 금액으로 계산합니다(§104①2·3).</small></p>
+
+    <h3>공제율이 어떻게 달라지는지 (예: 보유 15년·거주 5년, 1세대 1주택)</h3>
+    <ul>
+      <li><strong>2027년</strong>: 보유 40% + 거주 20% = <strong>60%</strong></li>
+      <li><strong>2028년</strong>: 보유 20% + 거주 30% = <strong>50%</strong></li>
+      <li><strong>2029년</strong>: 거주만 40% = <strong>40%</strong></li>
+    </ul>
+    <p>보유기간이 길고 거주기간이 짧은 주택은 해가 갈수록 공제가 줄어듭니다. 반대로 <strong>보유 10년·거주 10년</strong>이면 2027년 80%, 2028년 80%(20%+60%), 2029년 80%로 세 시점의 공제율이 같아져 세액 차이가 거의 없습니다. 거주 2년 미만이면 2029년 공제율은 0%가 됩니다.</p>
+
+    <h2 id="examples">③ 대표 시나리오 3가지</h2>
+    <p>아래 수치는 이 페이지의 계산기에 같은 값을 넣었을 때 나오는 결과입니다. (모두 가정이며, 필요경비·양도가액은 실제와 다를 수 있습니다.)</p>
+
+    <h3>사례 1 — 8억 원에 사서 15억 원에 파는 1세대 1주택 (보유 15년·거주 5년)</h3>
+    <p>필요경비 2,000만 원. 양도차익 6억 8,000만 원 중 12억 원 초과분 비율(20%)인 1억 3,600만 원만 과세 대상입니다.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2027년</th><th scope="col">2028년</th><th scope="col">2029년</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">공제율</th><td>60%</td><td>50%</td><td>40%</td></tr>
+          <tr><th scope="row">과세표준</th><td>5,190만 원</td><td>6,550만 원</td><td>7,910만 원</td></tr>
+          <tr><th scope="row">양도소득세</th><td>669만 6,000원</td><td>996만 원</td><td>1,322만 4,000원</td></tr>
+          <tr class="total"><th scope="row">총 세액(지방세 포함)</th><td>736만 5,600원</td><td>1,095만 6,000원</td><td>1,454만 6,400원</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>사례 2 — 6억 원에 사서 20억 원에 파는 60세 이상 1세대 1주택 (보유 12년·거주 10년, 이주 감면)</h3>
+    <p>필요경비 1억 원. 과세 대상 양도차익은 5억 2,000만 원, 공제율은 세 시점 모두 80%로 같습니다. 차이는 고령 1주택자 이주 감면(2027년 50%·2028년 30%)에서 생깁니다.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2027년</th><th scope="col">2028년</th><th scope="col">2029년</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">산출세액</th><td>1,320만 원</td><td>1,320만 원</td><td>1,320만 원</td></tr>
+          <tr><th scope="row">감면액</th><td>−660만 원</td><td>−396만 원</td><td>—</td></tr>
+          <tr class="total"><th scope="row">총 세액(지방세 포함)</th><td>726만 원</td><td>1,016만 4,000원</td><td>1,452만 원</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>사례 3 — 5억 원에 사서 9억 원에 파는 조정대상지역 2주택자 (보유 8년)</h3>
+    <p>필요경비 5,000만 원. 중과 대상이라 공제가 배제되고, 기본공제 250만 원만 적용됩니다. 과세표준 3억 4,750만 원에 기본세율 40%와 해마다 다른 가산세율이 붙습니다.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2027년</th><th scope="col">2028년</th><th scope="col">2029년</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">가산세율</th><td>+5%p</td><td>+10%p</td><td>+20%p</td></tr>
+          <tr><th scope="row">산출세액</th><td>1억 3,043만 5,000원</td><td>1억 4,781만 원</td><td>1억 8,256만 원</td></tr>
+          <tr class="total"><th scope="row">총 세액(지방세 포함)</th><td>1억 4,347만 8,500원</td><td>1억 6,259만 1,000원</td><td>2억 81만 6,000원</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="faq">④ 자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>2027년에 팔면 세금이 가장 적은가요?</summary>
+        <div class="answer"><p>같은 보유·거주 기간을 기준으로 비교하면 2027년이 가장 낮거나 같고, 2028년·2029년 순으로 세액이 같거나 커집니다. 2028·2029년으로 갈수록 보유기간 공제 비중이 줄어 2029년에는 보유기간 공제가 사라지고, 조정대상지역 다주택 중과 가산은 5·10%p → 10·15%p → 20·30%p로 커지며, 공제 한도도 없음 → 20억 → 10억 원으로 줄어듭니다. 고령 1주택자 이주 감면도 2027년 50%·2028년 30%로 줄다가 2029년에는 없어집니다. 다만 매도를 늦추면 그만큼 보유·거주 기간이 늘어 공제율이 올라갈 수 있으므로, 실제 매도 시점의 기간을 넣어 세 시점을 직접 비교해 보시기 바랍니다.</p></div>
+      </details>
+      <details>
+        <summary>12억 원 이하 1세대 1주택인데 세액이 0원으로 나옵니다.</summary>
+        <div class="answer"><p>1세대 1주택 비과세 요건을 충족하고 양도가액이 12억 원 이하이면 양도소득세가 과세되지 않습니다(소득세법 제89조 제1항 제3호). 이 경우 세 시점 모두 0원이 표시되는 것이 정상입니다.</p></div>
+      </details>
+      <details>
+        <summary>12억 원을 넘는 고가주택은 어떻게 계산하나요?</summary>
+        <div class="answer"><p>1세대 1주택 비과세 요건을 갖춘 고가주택은 전체 양도차익이 아니라 (양도가액 − 12억 원) ÷ 양도가액 비율에 해당하는 양도차익만 과세합니다. 장기보유특별공제액도 같은 비율을 곱합니다(소득세법 제95조 제3항, 시행령 제160조).</p></div>
+      </details>
+      <details>
+        <summary>다주택자인데 조정대상지역이 아니면 중과가 적용되나요?</summary>
+        <div class="answer"><p>조정대상지역이 아니면 다주택 중과 가산세율이 적용되지 않습니다. 다만 공제는 1세대 1주택 공제표가 아니라 그 밖의 주택 공제율(2027년 보유기간별 6~30%, 2028년 보유·거주 중 높은 것, 2029년 거주 4~30%)이 적용됩니다.</p></div>
+      </details>
+      <details>
+        <summary>2029년부터는 왜 거주기간만 반영되나요?</summary>
+        <div class="answer"><p>2026년 12월 2일 국회를 통과한 소득세법 개정안은 주택의 장기보유특별공제를 거주기간 기준의 장기거주 소득공제로 전환합니다. 2029년 1월 1일 이후 양도분부터는 1세대 1주택은 거주 연 8%(2년 16% ~ 10년 이상 80%), 그 밖의 주택은 거주 4~30%만 적용되고 보유기간 공제는 없습니다.</p></div>
+      </details>
+      <details>
+        <summary>기본공제 2,500만 원은 아무나 받을 수 있나요?</summary>
+        <div class="answer"><p>아닙니다. 1세대 1주택으로서 보유기간 중 거주기간이 10년 이상이고 양도가액이 30억 원 이하인 경우에만 연 2,500만 원이 적용됩니다(소득세법 제103조 제1항 단서, 2027년 1월 1일 이후 양도분). 대통령령으로 정하는 특수관계인에게 양도하는 경우는 제외되고 공동·분할 양도 등은 별도 산정 규정이 적용될 수 있습니다. 요건을 갖추지 못하면 종전처럼 연 250만 원입니다. 2,500만 원 중 250만 원을 넘는 부분은 그 주택의 양도소득금액에서만 공제합니다.</p></div>
+      </details>
+      <details>
+        <summary>고령 1주택자 이주 감면(2027년 50%)은 어떤 제도인가요?</summary>
+        <div class="answer"><p>수도권 주택을 2027년 또는 2028년에 양도하고 수도권 밖으로 이주하는 60세 이상 1세대 1주택자에게 양도소득세를 감면하는 조세특례제한법 제71조의3 신설 조항입니다. 2027년 양도분은 50%(한도 5억 원), 2028년 양도분은 30%(한도 3억 원)입니다. 보유기간 중 5년 이상 거주하고 양도일 현재 2년 이상 계속 거주하는 요건을 함께 갖추어야 하며, 요건을 어기면 감면세액을 추징합니다.</p></div>
+      </details>
+      <details>
+        <summary>이 계산기에 반영되지 않은 항목은 무엇인가요?</summary>
+        <div class="answer"><p>부부 공동명의 지분 안분, 상속·증여 취득가액, 분양권과 조합원입주권, 부담부증여, 여러 감면의 중복 적용, 2년 미만 보유 중과 주택의 비교과세 세부, 지방소득세 감면, 세부담상한 등은 반영하지 않았습니다. 1세대 1주택의 2년 거주요건 예외 등 시행령 위임 사항은 별도 확인이 필요합니다.</p></div>
+      </details>
+    </div>
+
+    <h2 id="sources">⑤ 법령·공식 출처 및 확인일</h2>
+    <div class="source-meta">
+      <span>법령 확인일: <strong>2026-12-09</strong></span>
+      <span>개정법 상태: 2026-12-22 공포 · 항목별 시행일 상이</span>
+    </div>
+    <div class="sources">
+      <ol>
+        <li><a href="https://www.law.go.kr/법령/소득세법/제95조" target="_blank" rel="noopener">소득세법 제95조</a>(양도소득금액과 장기거주 소득공제액 및 장기보유 소득공제액) — 국가법령정보센터</li>
+        <li><a href="https://www.law.go.kr/법령/소득세법/제103조" target="_blank" rel="noopener">소득세법 제103조</a>(양도소득 기본공제) — 1세대 1주택·거주 10년·30억 원 이하 2,500만 원</li>
+        <li><a href="https://www.law.go.kr/법령/소득세법/제104조" target="_blank" rel="noopener">소득세법 제104조</a>(양도소득세의 세율) — 기본세율·단기세율·다주택 중과</li>
+        <li><a href="https://www.law.go.kr/법령/소득세법/제89조" target="_blank" rel="noopener">소득세법 제89조</a>(비과세 양도소득) — 1세대 1주택, 12억 원 초과 고가주택 제외</li>
+        <li><a href="https://www.law.go.kr/법령/소득세법/제55조" target="_blank" rel="noopener">소득세법 제55조</a>(세율) — 6~45% 8구간 기본세율</li>
+        <li>소득세법 일부개정법률안(대안, 의안번호 2223414) — 2026-12-02 국회 본회의 통과 · 2026-12-22 법률 제22151호 공포</li>
+        <li>조세특례제한법 일부개정법률안(대안, 의안번호 2223419) — 제71조의3(수도권 밖으로 이주하는 고령자 등의 수도권주택에 대한 양도소득세 감면) 신설안 · 2026-12-22 법률 제22152호 공포(세부 조문 대조 필요)</li>
+        <li><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2312&amp;cntntsId=7711" target="_blank" rel="noopener">국세청 — 양도소득세 세율 안내</a></li>
+        <li><a href="https://www.hometax.go.kr" target="_blank" rel="noopener">국세청 홈택스</a> — 양도소득세 모의계산(현행 법 단일 계산)</li>
+      </ol>
+    </div>
+
+    <h3>업데이트 이력</h3>
+    <ul class="history">
+      <li><strong>2026-12-22</strong> 개정법 공포 및 제103조·제95조 시행일 확인. 기존 계산 시나리오 및 계산 로직은 그대로 유지했습니다.</li>
+      <li><strong>2026-12-09</strong> FAQ “2027년에 팔면 세금이 가장 적은가요” 문구를 계산 엔진과 일치하도록 수정했습니다. 같은 보유·거주 기간에서는 2027년 ≤ 2028년 ≤ 2029년 순으로 세액이 같거나 커집니다.</li>
+      <li><strong>2026-12-08</strong> 최초 공개. 2026-12-02 국회 통과 개정안(장기거주 소득공제, 기본공제 2,500만 원, 다주택 중과 한시 완화, 고령 1주택자 이주 감면) 반영.</li>
+    </ul>
+    <p><small>공포 법률과 시행령을 대조한 후 부칙·시행령 문안을 대조해 이 페이지와 계산 로직을 함께 갱신합니다. 수치가 달라지는 경우 이 이력에 날짜와 변경 내용을 남깁니다.</small></p>
+
+    <div class="guide-links">
+      <strong>더 깊이 읽기</strong>
+      <a href="../guides/yangdo-2027-2029.html">2027·2028·2029년 양도소득세 개편 총정리</a>
+      <a href="../guides/boyuse-geonbo-2027.html">공시가격이 오르면 재산세·종부세·건보료가 함께 오르는 구조</a>
+      <a href="../guides/">가이드 전체 보기 →</a>
+    </div>
+
+  </div><!-- /.read -->
+
+</div><!-- /.wrap -->
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="index.html">양도 시점 비교기</a>
+      <a href="../boyuse/index.html">보유세 3종</a>
+      <a href="../jeonse/index.html">전월세 판정기</a>
+      <a href="../guides/">가이드</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+    <p>하우징택스는 부동산·주거 관련 세금과 법령을 계산·정리하는 참고용 도구 모음입니다. 모든 결과는 입력한 가정에 따른 모의 계산이며 법적·세무적 효력이 없습니다.</p>
+    <p>2026년 12월 22일 두 개정법 공포를 확인했습니다. 세부 조문과 시행령은 추가 확인이 필요하며, 본 사이트는 참고용 모의 계산입니다.</p>
+    <p class="copy">© 2026 하우징택스 · 세무·법률 자문을 제공하지 않습니다.</p>
+  </div>
+</footer>
+
+<script src="../assets/yangdo-core.js"></script>
+<script src="../assets/yangdo.js"></script>
+</body>
+</html>

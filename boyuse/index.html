@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 보유세 3종 계산기 — 재산세·종합부동산세·지역가입자 건강보험료 | 하우징택스</title>
+<meta name="description" content="공시가격 하나로 재산세(본세+도시지역분+지방교육세), 종합부동산세(농특세 포함), 지역가입자 건강보험료와 피부양자 유지·탈락을 2026년과 2027년으로 나누어 계산합니다. 2027년 재산세 1주택 특례 유지·종료 두 시나리오와 2026-12-02 국회 통과 종부세 개정안(공포 전)을 반영한 참고용 모의 계산입니다.">
+<link rel="canonical" href="https://tax.songha85.com/boyuse/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027 보유세 3종 계산기 — 재산세·종부세·건강보험료">
+<meta property="og:description" content="공시가격 하나로 재산세·종부세·지역가입자 건보료·피부양자 판정을 2026년과 2027년으로 비교합니다.">
+<meta property="og:url" content="https://tax.songha85.com/boyuse/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2027 보유세 3종 계산기",
+  "url": "https://tax.songha85.com/boyuse/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "웹 브라우저",
+  "inLanguage": "ko",
+  "description": "공시가격 하나로 재산세(본세+도시지역분+지방교육세), 종합부동산세(농어촌특별세 포함), 지역가입자 건강보험료를 한 표에 계산하고 2026년과 2027년의 차액을 비교합니다. 피부양자 유지·탈락도 함께 판정하며, 2027년 재산세 1주택 특례는 유지·종료 두 시나리오로 나누어 제시합니다.",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "featureList": [
+    "재산세 본세·도시지역분·지방교육세 합계 계산",
+    "종합부동산세 계산(재산세 본세 공제·1주택 세액공제·농어촌특별세 포함)",
+    "지역가입자 건강보험료 소득분·재산분·장기요양보험료 계산",
+    "피부양자 자격 유지·탈락 판정",
+    "2026년과 2027년 보유 부담 차액 비교",
+    "2027년 재산세 1주택 특례 유지·종료 두 시나리오 제시"
+  ],
+  "provider": {
+    "@type": "Organization",
+    "name": "하우징택스 운영팀",
+    "url": "https://tax.songha85.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "2027년에는 보유세가 얼마나 오르나요?", "acceptedAnswer": {"@type": "Answer", "text": "공시가격만으로는 정해지지 않습니다. 현행법대로면 2027년에는 1세대 1주택 재산세 특례가 끝나 표준세율(0.1~0.4%)과 공정시장가액비율 60%가 적용되고, 종합부동산세는 2026-12-02 국회를 통과한 개정안에 따라 거주 여부에 따라 기본공제가 14억 원·12억 원으로 나뉘며 공정시장가액비율 하한이 70%로 올라갑니다. 이 페이지에서 '특례 유지'와 '특례 종료' 두 시나리오를 모두 계산해 차액을 확인해 보세요."}},
+    {"@type": "Question", "name": "2027년 재산세 1주택 특례가 연장되면 2026년과 똑같아지나요?", "acceptedAnswer": {"@type": "Answer", "text": "세율은 같아지지만 세액이 같다고 단정할 수 없습니다. 1주택 공정시장가액비율(공시 3억 원 이하 43%, 6억 원 이하 44%, 6억 원 초과 45%)은 법률이 아니라 매년 시행령으로 정하는 숫자로, 현행 규정은 2026년 납세의무 성립분까지만 정해져 있습니다. 2027년 비율이 60%로 돌아가면 특례세율이 유지되어도 과세표준이 커져 재산세와 건강보험료 재산분이 함께 늘어납니다."}},
+    {"@type": "Question", "name": "종부세 1주택 기본공제 14억 원은 아무나 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 2026-12-02 국회를 통과한 종합부동산세법 개정안은 1세대 1주택자의 기본공제를 실제로 그 주택에 거주하는 경우 14억 원, 거주하지 않는 경우 12억 원으로 나눕니다(제8조 제1항). 거주 판정 방법과 부득이한 사유의 범위는 시행령으로 정해질 예정입니다. 또 납세의무 기준금액은 14억 원으로 따로 정해져, 공시가격이 14억 원 이하면 거주 여부와 관계없이 종부세 납세의무가 없습니다."}},
+    {"@type": "Question", "name": "부부 공동명의면 종부세가 줄어드나요?", "acceptedAnswer": {"@type": "Answer", "text": "공동명의 1주택자는 1인당 공시가격 지분(보통 50%)에 대해 각자 계산하므로 공제를 두 번 받는 효과가 있습니다. 다만 개정안은 공동명의 1주택의 기본공제를 거주 9억 원, 비거주 6억 원으로 낮췄고(종전 9억 원), 납세의무 기준도 1인당 9억 원입니다. 2026년 9월 16일~30일 신청에 따라 부부를 각각 납세의무자로 계산한 세액과 한 사람만 납세의무자로 계산한 세액 중 적은 금액으로 결정되는 비교 규정도 신설되었습니다."}},
+    {"@type": "Question", "name": "지역가입자 건강보험료는 왜 집 때문에 오르나요?", "acceptedAnswer": {"@type": "Answer", "text": "지역가입자 보험료는 소득분과 재산분을 더해 정합니다. 재산분은 재산세 과세표준 합계에서 1억 원을 뺀 금액을 60개 등급의 점수로 바꾼 뒤 점수당 211.5원을 곱합니다. 그래서 공정시장가액비율이 45%에서 60%로 오르면 재산세뿐 아니라 건강보험료 재산분도 함께 오릅니다. 2026년 보험료율 7.19%, 점수당 211.5원은 2027년에도 같은 값으로 유지하기로 발표되었습니다."}},
+    {"@type": "Question", "name": "피부양자에서 탈락하면 보험료를 얼마나 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "피부양자 자격은 소득 합계 연 2,000만 원 이하이면서 재산세 과세표준 합계가 5억 4천만 원 이하일 때 인정됩니다. 과세표준이 5억 4천만 원을 넘고 9억 원 이하이면 연 소득 1,000만 원 이하일 때만 인정되고, 9억 원을 넘으면 두 경로 모두 막힙니다. 탈락하면 지역가입자로 전환되어 이 페이지에 표시되는 월 보험료(소득분+재산분+장기요양)를 내게 됩니다."}},
+    {"@type": "Question", "name": "공시가격이 같으면 세금도 같은가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 같은 공시가격이라도 ① 1세대 1주택인지 ② 그 집에 실제로 거주하는지 ③ 공동명의인지 ④ 만 나이와 보유·거주기간 ⑤ 세대 소득에 따라 재산세 특례, 종부세 기본공제·세액공제, 건강보험료가 모두 달라집니다. 재산세는 6월 1일, 종부세는 6월 1일 과세기준일 현재의 상태로 판정합니다."}},
+    {"@type": "Question", "name": "이 계산기에 반영되지 않은 것은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "재산세 세부담상한(지방세법 제115조)과 과세표준상한제, 지역자원시설세(소방분), 종부세 세부담상한(직전연도 세액의 150%), 1세대 1주택 특례주택(상속주택·지방 저가주택 등), 부득이한 비거주 인정, 각종 감면, 공동명의 지분율이 50%가 아닌 경우, 주택 외 재산(토지·건축물)의 과세표준은 반영하지 않았습니다. 피부양자 판정은 재산세 과세표준과 소득 합계 금액으로만 하며 사업소득 유무(사업자등록, 연 500만 원 초과 사업소득)는 입력받지 않으므로, 사업소득이 있으면 국민건강보험공단에 별도로 확인해야 합니다. 2027년 종부세 공정시장가액비율은 법정 하한 70%를 가정했습니다."}}
+  ]
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6178204991283169" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>하우징택스</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="../yangdo/index.html">양도 시점 비교기</a>
+      <a href="index.html" aria-current="page">보유세 3종</a>
+      <a href="../jeonse/index.html">전월세 판정기</a>
+      <a href="../guides/">가이드</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <div class="page-head">
+    <span class="eyebrow">법령 확인일 2026-12-09 · 2027년 성립분 개정 반영(공포 전)</span>
+    <h1>2027 보유세 3종 계산기 — 재산세·종부세·건강보험료</h1>
+    <p class="lead">공시가격 하나로 <strong>재산세(본세+도시지역분+지방교육세)</strong>, <strong>종합부동산세(농어촌특별세 포함)</strong>, <strong>지역가입자 건강보험료</strong>를 한 표에 계산하고, 2026년과 2027년의 차액을 비교합니다. 2027년 재산세 1주택 특례는 <strong>아직 확정되지 않아</strong> 유지·종료 두 시나리오로 나누어 제시합니다.</p>
+  </div>
+
+  <div class="notice notice--warn notice--fixed">
+    <strong>먼저 확인하세요 — 2027년 재산세 1주택 특례는 아직 확정되지 않았습니다.</strong>
+    1세대 1주택 재산세 특례(과표구간별 세율 0.05%p 인하 + 공정시장가액비율 43~45%)는 현행법상 <strong>2026년 납세의무 성립분까지만</strong> 정해져 있습니다. 2029년까지 3년 연장하는 정부안(2026-08-26 발표, 의안 2221926)은 2026-12-08 기준 <strong>국회 심사 중</strong>입니다. 이 페이지는 통과 여부를 단정하지 않고 <strong>“특례 유지”와 “특례 종료” 두 시나리오</strong>로만 보여 줍니다. 2027년 공정시장가액비율도 시행령으로 아직 정해지지 않았습니다.
+  </div>
+
+  <div class="notice">
+    <strong>참고용 모의 계산입니다.</strong> 이 화면의 수치는 2026년 현행 법령, 2026-12-02 국회 본회의를 통과한 종합부동산세법 개정안(공포 전), 2026년 건강보험료율 고시를 기준으로 계산한 추정치이며 <strong>법적·세무적 효력이 없습니다.</strong> 공포 문안·시행령·개별 사실관계에 따라 실제 고지세액은 달라질 수 있습니다. 특정 선택을 권유하지 않습니다.
+  </div>
+
+  <form id="boyuse-form" class="card calc" novalidate>
+    <fieldset>
+      <legend>1. 주택과 공시가격</legend>
+      <div class="field-grid">
+        <div class="field">
+          <label for="pubPrice">공시가격</label>
+          <input type="text" id="pubPrice" name="pubPrice" inputmode="numeric" placeholder="예: 900,000,000" autocomplete="off">
+          <span class="hint" data-money-hint="pubPrice"></span>
+          <span class="hint">6월 1일 기준 주택 공시가격. 여러 채면 합계를 넣으세요(재산세는 한 채로 가정해 계산합니다).</span>
+        </div>
+        <div class="field">
+          <label for="houseCount">보유 주택 수</label>
+          <select id="houseCount" name="houseCount">
+            <option value="1">1주택</option>
+            <option value="2">2주택</option>
+            <option value="3">3주택 이상</option>
+          </select>
+          <span class="hint">세대원 전체 기준. 1주택이면 1세대 1주택으로 봅니다.</span>
+        </div>
+        <div class="field">
+          <label for="reside">그 주택 실거주 여부</label>
+          <select id="reside" name="reside">
+            <option value="yes">거주(실거주)</option>
+            <option value="no">비거주</option>
+          </select>
+          <span class="hint">2027년 종부세 기본공제(거주 14억·비거주 12억)와 세액공제 기준입니다.</span>
+        </div>
+        <div class="field field--wide">
+          <div class="checkline">
+            <input type="checkbox" id="joint" name="joint">
+            <label for="joint">부부 공동명의 1주택(지분 50%씩)
+              <span class="hint">체크하면 종부세를 1인 지분(50%)으로 각자 계산해 두 사람 몫을 합산합니다. 재산세·건강보험료는 주택 전체 기준입니다.</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>2. 연령과 보유·거주 기간</legend>
+      <div class="field-grid">
+        <div class="field">
+          <label for="age">만 나이</label>
+          <input type="number" id="age" name="age" min="0" max="120" step="1" value="65" inputmode="numeric">
+          <span class="hint">종부세 고령자 세액공제(60~65세 20%, 65~70세 30%, 70세 이상 40%)에 쓰입니다.</span>
+        </div>
+        <div class="field">
+          <label for="holdYears">보유기간(년)</label>
+          <input type="number" id="holdYears" name="holdYears" min="0" max="80" step="1" value="10" inputmode="numeric">
+          <span class="hint">2026년 종부세 장기보유 세액공제(5년 20%·10년 40%·15년 50%) 기준입니다.</span>
+        </div>
+        <div class="field">
+          <label for="resideYears">거주기간(년)</label>
+          <input type="number" id="resideYears" name="resideYears" min="0" max="80" step="1" value="10" inputmode="numeric">
+          <span class="hint">2027년부터 장기 세액공제가 거주기간 기준으로 바뀝니다. 보유기간을 넘을 수 없습니다.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>3. 세대 소득 (건강보험료·피부양자 판정)</legend>
+      <div class="field-grid">
+        <div class="field">
+          <label for="income">세대 연간 소득 합계</label>
+          <input type="text" id="income" name="income" inputmode="numeric" placeholder="예: 24,000,000" autocomplete="off">
+          <span class="hint" data-money-hint="income"></span>
+          <span class="hint">이자·배당·사업·근로·연금·기타소득 합계. 피부양자 판정에는 이 금액을 그대로 씁니다.</span>
+        </div>
+        <div class="field">
+          <label for="incomeEval">지역가입자 소득 평가</label>
+          <select id="incomeEval" name="incomeEval">
+            <option value="1">사업·이자·배당·기타 위주 (100% 반영)</option>
+            <option value="0.5">근로·연금 위주 (50% 반영)</option>
+          </select>
+          <span class="hint">건강보험료 소득분은 근로·연금소득의 50%만 반영합니다(시행규칙 §44).</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>4. 2027년 시나리오</legend>
+      <div class="field-grid">
+        <div class="field field--wide">
+          <label for="special2027">2027년 재산세 1주택 특례</label>
+          <select id="special2027" name="special2027">
+            <option value="keep">유지 — 세율 0.05%p 인하 + 공정시장가액비율 43~45% 계속</option>
+            <option value="end">종료 — 표준세율 + 공정시장가액비율 60%</option>
+          </select>
+          <span class="hint">두 시나리오 모두 표에 함께 표시됩니다. 위 선택은 요약과 카드에 반영됩니다.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="form-actions">
+      <button type="submit" class="btn">2026년·2027년 비교하기</button>
+      <button type="button" class="btn btn--ghost" id="fill-sample">예제 값 넣어보기</button>
+      <button type="reset" class="btn btn--ghost">초기화</button>
+      <span class="form-error" id="form-error" hidden></span>
+    </div>
+  </form>
+
+  <!-- ===================== 결과 ===================== -->
+  <section class="results" id="boyuse-results" hidden aria-hidden="true" aria-live="polite">
+    <div class="result-top">
+      <h2>2026년 · 2027년 보유 부담 비교</h2>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <small class="muted">2026-12-08 확인 · 2027년 재산세 특례 미확정</small>
+        <button type="button" class="btn btn--ghost" id="copy-result" style="padding:7px 14px;font-size:.85rem">결과 요약 복사</button>
+        <button type="button" class="btn btn--ghost" id="print-result" style="padding:7px 14px;font-size:.85rem">결과 인쇄</button>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite" hidden></span>
+      </div>
+    </div>
+
+    <p class="summary-line" id="summary-line"></p>
+
+    <div class="year-cards" id="year-cards"></div>
+
+    <div class="table-scroll">
+      <table class="data">
+        <caption>항목별 상세 비교 (단위: 원, 건강보험료는 월·연 기준)</caption>
+        <thead>
+          <tr>
+            <th scope="col">항목</th>
+            <th scope="col">2026년</th>
+            <th scope="col">2027년 · 특례 유지</th>
+            <th scope="col">2027년 · 특례 종료</th>
+          </tr>
+        </thead>
+        <tbody id="compare-body"></tbody>
+      </table>
+    </div>
+
+    <ul class="calc-notes" id="calc-notes"></ul>
+
+    <div class="notice notice--flat disclaimer">
+      <strong>다시 한 번 확인해 주세요.</strong> 위 금액은 입력한 가정에 따른 모의 계산입니다. 실제 고지세액은 6월 1일 과세기준일의 보유·거주 상태, 지방자치단체의 과세표준 결정, 재산세 세부담상한과 과세표준상한제, 종부세 세부담상한(직전연도 세액의 150%), 각종 감면·특례주택 인정 여부에 따라 달라집니다. 건강보험료는 공단의 자격 심사와 소득·재산 자료 반영 시점(1~10월 전전년, 11~12월 전년)에 따라 달라지므로, 확정 금액은 국민건강보험공단 고지서로 확인하세요. 법적·세무적 효력이 없습니다.
+    </div>
+
+    <div class="cross-sell">
+      <p class="cross-sell__kicker">이어서 확인해 보세요</p>
+      <div class="cross-grid">
+        <a class="cross-card" href="../yangdo/index.html">
+          <span class="cross-card__tag">양도 시점 비교기</span>
+          <strong>지금 팔 때 vs 2028·2029년 양도세 차이는?</strong>
+          <span class="cross-card__desc">같은 집, 같은 가격으로 2027·2028·2029년 양도소득세를 나란히 비교합니다.</span>
+          <span class="cross-card__cta">양도세 비교하기 →</span>
+        </a>
+        <a class="cross-card cross-card--guide" href="../guides/boyuse-geonbo-2027.html">
+          <span class="cross-card__tag">가이드</span>
+          <strong>공시가격이 오르면 재산세·종부세·건보료가 함께 오르는 구조</strong>
+          <span class="cross-card__desc">피부양자 탈락까지 이어지는 2027년 기준 세 부담의 연결을 표로 정리했습니다.</span>
+          <span class="cross-card__cta">가이드 읽기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 고유 콘텐츠 ===================== -->
+  <div class="read">
+
+    <h2 id="what-changes">① 2026년과 2027년, 무엇이 달라지나</h2>
+    <p>보유세는 세금마다 <strong>과세기준일이 6월 1일</strong>로 같지만, 근거 법률과 담당 기관이 다릅니다. 재산세는 지방자치단체가 지방세법으로, 종합부동산세는 국세청이 종합부동산세법으로, 건강보험료는 국민건강보험공단이 국민건강보험법으로 부과합니다. 그래서 <strong>공시가격 하나가 세 제도에 서로 다른 경로로 영향을 줍니다.</strong></p>
+
+    <div class="table-scroll">
+      <table class="data">
+        <caption>2026년(현행)과 2027년(성립분) 비교 — 2026-12-08 확인</caption>
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">2026년</th>
+            <th scope="col">2027년</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">재산세 과세표준 비율</th>
+            <td>1세대 1주택 43~45%<br>그 밖의 주택 60%</td>
+            <td><strong>미확정.</strong> 시행령을 고치지 않으면 60%<br>(1주택 특례는 2026년 성립분까지)</td>
+          </tr>
+          <tr>
+            <th scope="row">재산세 세율</th>
+            <td>1주택(공시 9억 이하) 0.05~0.35%<br>그 밖의 주택 0.1~0.4%</td>
+            <td>특례 연장안 통과 시 현행 유지<br>미통과 시 전부 0.1~0.4%</td>
+          </tr>
+          <tr>
+            <th scope="row">종부세 기본공제</th>
+            <td>1세대 1주택 12억 원<br>그 외 9억 원(공동명의 1인당 9억 원)</td>
+            <td>1세대 1주택 <strong>거주 14억·비거주 12억</strong><br>공동명의 거주 9억·비거주 6억<br>그 외 4억+(5억×거주주택 비율)</td>
+          </tr>
+          <tr>
+            <th scope="row">종부세 공정시장가액비율</th>
+            <td>60%</td>
+            <td>법정 하한이 70%로 상향<br>(실제 비율은 시행령, 이 계산은 70% 가정)</td>
+          </tr>
+          <tr>
+            <th scope="row">종부세 세율</th>
+            <td>2주택 이하 0.5~2.7%<br>3주택 이상 0.5~5.0%</td>
+            <td>2주택 이하 0.5~3.5%로 인상<br>3주택 이상은 0.5~5.0%(2028년 표)</td>
+          </tr>
+          <tr>
+            <th scope="row">종부세 1주택 세액공제</th>
+            <td>연령 + <strong>보유기간</strong>(5년 20%·10년 40%·15년 50%)<br>공제율 합계 80%, 금액 한도 없음</td>
+            <td>연령 + <strong>거주기간</strong>(같은 공제율)<br>2027년은 보유기간 공제(절반)와 비교해 큰 금액<br>공제금액 한도 <strong>800만 원</strong></td>
+          </tr>
+          <tr>
+            <th scope="row">지역가입자 건보료</th>
+            <td>보험료율 7.19% · 점수당 211.5원</td>
+            <td>보험료율·점수당 금액 동결(2027년도 같은 값)<br>장기요양보험료율 0.9448% → <strong>0.9994%</strong><br>나머지 차이는 재산 과세표준에서 발생</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>근거: 지방세법 §110·§111·§111의2, 시행령 §109(2026년 성립분). 종합부동산세법 개정안(대안, 의안 2223417, 2026-12-02 국회 본회의 원안가결·공포 전) §7①·§8①·§9①·§9⑤·§9⑧·§9⑨. 국민건강보험법 시행령 §44, 보건복지부 고시 제2025-222호.</small></p>
+
+    <h3>재산세 특례가 끝나면 왜 건강보험료까지 오르나요</h3>
+    <p>지역가입자 건강보험료의 재산분은 <strong>재산세 과세표준</strong>으로 등급을 매깁니다. 시세나 공시가격이 아니라, 재산세를 매길 때 쓰는 과세표준(공시가격 × 공정시장가액비율)입니다. 그래서 공정시장가액비율이 45%에서 60%로 오르면 재산세가 오르는 것과 <strong>같은 금액만큼 건강보험료 재산분도 함께 오릅니다.</strong> 재산세는 7월·9월 두 번, 건보료는 매달 나오기 때문에 체감 시점이 다를 뿐 원인은 하나입니다.</p>
+    <p>여기에 <strong>피부양자 자격</strong>이 걸립니다. 재산세 과세표준 합계가 5억 4천만 원을 넘으면 연 소득 1,000만 원 이하일 때만 피부양자가 유지되고, 9억 원을 넘으면 소득과 관계없이 탈락합니다. 공시가격 12억 원 1주택(비율 45%)은 과세표준이 약 5억 4천만 원으로 경계선에 걸리고, 같은 집이 60%를 적용받으면 7억 2천만 원이 되어 소득이 조금만 있어도 피부양자에서 밀려납니다.</p>
+
+    <h3>재산세를 깎아 주는 종부세 공제의 역설</h3>
+    <p>종합부동산세는 산출세액에서 <strong>같은 해 주택분 재산세 본세를 공제</strong>합니다(종부세법 §9③). 그래서 재산세가 오르면 종부세는 그만큼 줄어듭니다. 보유세 총액은 늘지만, 두 세금을 따로 보면 방향이 반대인 경우가 생깁니다. 이 계산기는 재산세 공제를 산출세액 한도 안에서 반영하고, 공제 결과 종부세액이 0원이 되면 그 사실을 계산 메모에 표시합니다.</p>
+
+    <h2 id="how-to-calc">② 계산 원리</h2>
+
+    <h3>재산세 — 네 단계</h3>
+    <ol>
+      <li><strong>과세표준</strong> = 공시가격 × 공정시장가액비율<br>
+        <small>1세대 1주택 특례 비율은 공시 3억 원 이하 43%, 3억 초과 6억 원 이하 44%, 6억 원 초과 45%입니다(시행령 §109①2호). 그 밖의 주택은 60%입니다.</small></li>
+      <li><strong>본세</strong> = 과세표준 × 세율 − 누진공제<br>
+        <small>표준세율은 6천만 원 이하 0.1%, 1억 5천만 원 이하 0.15%, 3억 원 이하 0.25%, 3억 원 초과 0.4%이고, 공시 9억 원 이하 1세대 1주택은 구간마다 0.05%p 낮은 특례세율을 씁니다.</small></li>
+      <li><strong>도시지역분</strong> = 과세표준 × 0.14%</li>
+      <li><strong>지방교육세</strong> = 본세 × 20%<br>
+        <small>합계가 재산세 고지액입니다. 본세+도시지역분이 10만 원 이하면 7월에 한 번, 넘으면 7월과 9월에 절반씩 나누어 냅니다.</small></li>
+    </ol>
+
+    <h3>종합부동산세 — 다섯 단계</h3>
+    <ol>
+      <li><strong>납세의무 판정</strong> — 2026년은 공시가격 합계가 1세대 1주택 12억 원, 그 외 9억 원을 넘을 때입니다. 2027년은 1세대 1주택 14억 원, 공동명의·그 외 9억 원으로 기준이 따로 정해집니다.</li>
+      <li><strong>과세표준</strong> = (공시가격 − 기본공제) × 공정시장가액비율<br>
+        <small>2026년 60%, 2027년은 법정 하한 70%를 이 계산에서 가정했습니다.</small></li>
+      <li><strong>산출세액</strong> = 과세표준 × 세율 − 누진공제<br>
+        <small>2027년 2주택 이하 6억 초과 12억 이하 구간이 1.0%에서 1.3%로, 12억 초과 25억 이하가 1.3%에서 1.5%로, 25억 초과 50억 이하가 1.5%에서 2.0%로, 50억 초과 94억 이하가 2.0%에서 2.7%로, 94억 초과가 2.7%에서 3.5%로 오릅니다.</small></li>
+      <li><strong>공제</strong> — 재산세 본세를 먼저 빼고, 1세대 1주택자는 연령 공제와 장기 공제(2027년은 거주기간 기준)를 뺍니다. 2027년은 공제금액 800만 원 한도가 붙습니다.</li>
+      <li><strong>총액</strong> = 종부세액 + 농어촌특별세(종부세액의 20%)</li>
+    </ol>
+
+    <h3>지역가입자 건강보험료 — 네 단계</h3>
+    <ol>
+      <li><strong>재산분</strong> = 재산등급 점수 × 211.5원<br>
+        <small>재산세 과세표준 합계에서 1억 원을 빼고, 그 금액을 60개 등급표(시행령 별표4)에 넣어 점수를 구합니다.</small></li>
+      <li><strong>소득분</strong> = 소득월액 × 7.19%<br>
+        <small>소득월액은 연간 소득 ÷ 12입니다. 사업·이자·배당·기타소득은 100%, 근로·연금소득은 50%만 반영합니다(시행규칙 §44).</small></li>
+      <li><strong>건강보험료</strong> = 소득분 + 재산분 (10원 미만 버림, 월 20,160원~4,591,740원 범위)</li>
+      <li><strong>장기요양보험료</strong> = 건강보험료 × 장기요양보험료율 ÷ 7.19% — 2026년 0.9448%(약 13.14%), 2027년 0.9994%(13.90%)</li>
+    </ol>
+    <p><small>2026년 보험료율 7.19%·점수당 211.5원은 2027년도 같은 값으로 유지하기로 발표되었고, 장기요양보험료율은 2027년 0.9994%(건강보험료 대비 13.90%)로 오릅니다. 월 보험료 상·하한은 2026년 고시값을 적용했습니다. 다만 1~10월분은 전전년도, 11~12월분은 전년도 소득 자료를 쓰고, 재산분은 6월 1일 재산세 과세자료가 그해 11월부터 다음 연도 10월까지 반영되므로, 소득이나 공시가격이 바뀐 해에는 고지서 금액이 이 계산과 다를 수 있습니다.</small></p>
+    <p>이 계산기는 <strong>2026년과 2027년의 공시가격이 같다</strong>고 가정합니다. 공시가격이 오르면 과세표준이 커져 재산세·종부세·건강보험료가 한꺼번에 늘어나므로, 실제 부담을 보려면 2027년 공시가격을 따로 넣어 다시 계산해 보세요.</p>
+
+    <h3>피부양자 판정 — 소득은 모두, 재산은 하나만</h3>
+    <ul>
+      <li><strong>소득요건</strong> — 소득 합계 연 2,000만 원 이하. 여기에 사업소득이 없어야 합니다(사업자등록이 없고 사업소득이 연 500만 원 이하면 없는 것으로 봄).</li>
+      <li><strong>재산요건</strong> — 재산세 과세표준 합계 5억 4천만 원 이하이거나, 5억 4천만 원 초과 9억 원 이하이면서 연 소득 1,000만 원 이하.</li>
+      <li><strong>부양요건</strong> — 배우자, 직계존속, 직계비속과 그 배우자, 형제자매 중 미혼 65세 이상·30세 미만·장애인 등. 형제자매는 재산 과세표준 1억 8천만 원 이하입니다.</li>
+    </ul>
+    <div class="notice notice--info">
+      <strong>사업소득이 있다면 따로 확인해야 합니다.</strong> 이 계산기는 재산세 과세표준과 소득 합계 금액만으로 피부양자를 판정하며, <strong>사업소득 유무(사업자등록 여부, 연 500만 원 초과 사업소득 등)는 별도로 입력받지 않습니다</strong>. 사업소득이 있는 경우에는 위 소득요건을 충족해도 실제로는 피부양자가 아닐 수 있으므로, 국민건강보험공단에 자격을 따로 확인하세요.
+    </div>
+
+    <h2 id="examples">③ 대표 시나리오 3가지</h2>
+    <p>아래 수치는 이 페이지의 계산기에 같은 값을 넣었을 때 나오는 결과입니다. 모두 가정이며 실제 고지세액과 다를 수 있습니다.</p>
+
+    <h3>사례 1 — 공시 9억 원 1세대 1주택, 거주, 만 65세·보유 15년·거주 10년, 소득 없음</h3>
+    <p>재산세 특례(비율 45%·특례세율) 대상입니다. 종부세는 두 해 모두 공제선 아래여서 0원입니다. 큰 차이는 특례가 끝날 때 생깁니다.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2026년</th><th scope="col">2027년 특례 유지</th><th scope="col">2027년 특례 종료</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">재산세 과세표준</th><td>4,050만 원</td><td>4,050만 원</td><td>5,400만 원</td></tr>
+          <tr><th scope="row">재산세(3종 합계)</th><td>1,512,000원</td><td>1,512,000원</td><td>2,592,000원</td></tr>
+          <tr><th scope="row">종부세(농특세 포함)</th><td>0원</td><td>0원</td><td>0원</td></tr>
+          <tr><th scope="row">건보료(월)</th><td>162,956원</td><td>164,049원</td><td>189,096원</td></tr>
+          <tr class="total"><th scope="row">연간 합계(지역가입자)</th><td>3,467,472원</td><td>3,480,588원</td><td>4,861,152원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>특례가 끝나면 2026년보다 연간 1,393,680원(약 40.2%) 늘어납니다. 이 중 108만 원이 재산세, 31만 3,680원이 건강보험료입니다(2027년 장기요양보험료율 인상분 포함). 특례가 유지되어도 장기요양보험료율 인상으로 건보료가 월 1,093원 늘어납니다.</small></p>
+
+    <h3>사례 2 — 공시 25억 원 1세대 1주택, 비거주, 만 55세·보유 8년·거주 0년, 소득 3,000만 원(근로)</h3>
+    <p>2026년 종부세는 공제 12억 원, 2027년은 비거주 공제 12억 원이지만 공정시장가액비율이 70%로 올라 과세표준이 커집니다. 세액공제도 2026년 보유 8년 20%에서 2027년 10%로 줄어듭니다.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2026년</th><th scope="col">2027년 특례 유지</th><th scope="col">2027년 특례 종료</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">재산세(3종 합계)</th><td>6,219,000원</td><td>6,219,000원</td><td>8,544,000원</td></tr>
+          <tr><th scope="row">종부세 과세표준</th><td>7억 8,000만 원</td><td>9억 1,000만 원</td><td>9억 1,000만 원</td></tr>
+          <tr><th scope="row">종부세 세액공제율</th><td>20%(보유 8년)</td><td>10%(보유 8년)</td><td>10%(보유 8년)</td></tr>
+          <tr><th scope="row">종부세(농특세 포함)</th><td>1,468,800원</td><td>4,060,800원</td><td>2,440,800원</td></tr>
+          <tr><th scope="row">건보료(월)</th><td>350,780원</td><td>353,135원</td><td>389,275원</td></tr>
+          <tr class="total"><th scope="row">연간 합계(지역가입자)</th><td>11,897,160원</td><td>14,517,420원</td><td>15,656,100원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>특례가 끝나면 재산세가 232만 5,000원 오르는 대신, 재산세 본세를 종부세에서 공제하므로 종부세가 162만 원 줄어듭니다. 두 세금을 합치면 10,279,800원에서 10,984,800원으로 70만 5,000원만 늘어납니다. 특례를 하나의 숫자로만 보면 놓치는 부분입니다.</small></p>
+
+    <h3>사례 3 — 공시 40억 원 1세대 1주택, 거주, 만 70세·보유 20년·거주 12년, 소득 6,000만 원(근로)</h3>
+    <p>종부세 대상입니다. 2027년에는 공제가 14억 원으로 늘지만 공정시장가액비율이 70%로 올라 과세표준이 18억 2,000만 원이 되고, 세액공제는 800만 원 한도에 걸립니다.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2026년</th><th scope="col">2027년 특례 유지</th><th scope="col">2027년 특례 종료</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">재산세(3종 합계)</th><td>10,404,000원</td><td>10,404,000원</td><td>14,124,000원</td></tr>
+          <tr><th scope="row">종부세 산출세액</th><td>15,840,000원</td><td>20,700,000원</td><td>20,700,000원</td></tr>
+          <tr><th scope="row">재산세 공제</th><td>−6,570,000원</td><td>−6,570,000원</td><td>−8,970,000원</td></tr>
+          <tr><th scope="row">1주택 세액공제</th><td>−7,416,000원</td><td>−8,000,000원</td><td>−8,000,000원</td></tr>
+          <tr><th scope="row">종부세(농특세 포함)</th><td>2,224,800원</td><td>7,356,000원</td><td>4,476,000원</td></tr>
+          <tr><th scope="row">건보료(월)</th><td>512,288원</td><td>515,727원</td><td>554,270원</td></tr>
+          <tr class="total"><th scope="row">연간 합계(지역가입자)</th><td>18,776,256원</td><td>23,948,724원</td><td>25,251,240원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><small>2026년 세액공제율은 연령 40% + 보유 20년 50% = 80%(합계 한도)로 계산되어 741만 6,000원이 공제되었지만, 2027년에는 공제금액 한도 800만 원에 걸립니다. 공제율이 같아도 금액 한도가 생기면 결과가 달라집니다.</small></p>
+
+    <h2 id="faq">④ 자주 묻는 질문</h2>
+    <div class="faq">
+      <details>
+        <summary>2027년에는 보유세가 얼마나 오르나요?</summary>
+        <div class="answer"><p>공시가격만으로는 정해지지 않습니다. 현행법대로면 2027년에는 1세대 1주택 재산세 특례가 끝나 표준세율(0.1~0.4%)과 공정시장가액비율 60%가 적용되고, 종합부동산세는 2026-12-02 국회를 통과한 개정안에 따라 거주 여부에 따라 기본공제가 14억 원·12억 원으로 나뉘며 공정시장가액비율 하한이 70%로 올라갑니다. 이 페이지에서 ‘특례 유지’와 ‘특례 종료’ 두 시나리오를 모두 계산해 차액을 확인해 보세요.</p></div>
+      </details>
+      <details>
+        <summary>2027년 재산세 1주택 특례가 연장되면 2026년과 똑같아지나요?</summary>
+        <div class="answer"><p>세율은 같아지지만 세액이 같다고 단정할 수 없습니다. 1주택 공정시장가액비율(공시 3억 원 이하 43%, 6억 원 이하 44%, 6억 원 초과 45%)은 법률이 아니라 매년 시행령으로 정하는 숫자로, 현행 규정은 2026년 납세의무 성립분까지만 정해져 있습니다. 2027년 비율이 60%로 돌아가면 특례세율이 유지되어도 과세표준이 커져 재산세와 건강보험료 재산분이 함께 늘어납니다.</p></div>
+      </details>
+      <details>
+        <summary>종부세 1주택 기본공제 14억 원은 아무나 받을 수 있나요?</summary>
+        <div class="answer"><p>아닙니다. 2026-12-02 국회를 통과한 종합부동산세법 개정안은 1세대 1주택자의 기본공제를 실제로 그 주택에 거주하는 경우 14억 원, 거주하지 않는 경우 12억 원으로 나눕니다(제8조 제1항). 거주 판정 방법과 부득이한 사유의 범위는 시행령으로 정해질 예정입니다. 또 납세의무 기준금액은 14억 원으로 따로 정해져, 공시가격이 14억 원 이하면 거주 여부와 관계없이 종부세 납세의무가 없습니다.</p></div>
+      </details>
+      <details>
+        <summary>부부 공동명의면 종부세가 줄어드나요?</summary>
+        <div class="answer"><p>공동명의 1주택자는 1인당 공시가격 지분(보통 50%)에 대해 각자 계산하므로 공제를 두 번 받는 효과가 있습니다. 다만 개정안은 공동명의 1주택의 기본공제를 거주 9억 원, 비거주 6억 원으로 낮췄고(종전 9억 원), 납세의무 기준도 1인당 9억 원입니다. 2026년 9월 16일~30일 신청에 따라 부부를 각각 납세의무자로 계산한 세액과 한 사람만 납세의무자로 계산한 세액 중 적은 금액으로 결정되는 비교 규정도 신설되었습니다.</p></div>
+      </details>
+      <details>
+        <summary>지역가입자 건강보험료는 왜 집 때문에 오르나요?</summary>
+        <div class="answer"><p>지역가입자 보험료는 소득분과 재산분을 더해 정합니다. 재산분은 재산세 과세표준 합계에서 1억 원을 뺀 금액을 60개 등급의 점수로 바꾼 뒤 점수당 211.5원을 곱합니다. 그래서 공정시장가액비율이 45%에서 60%로 오르면 재산세뿐 아니라 건강보험료 재산분도 함께 오릅니다. 2026년 보험료율 7.19%, 점수당 211.5원은 2027년에도 같은 값으로 유지하기로 발표되었습니다.</p></div>
+      </details>
+      <details>
+        <summary>피부양자에서 탈락하면 보험료를 얼마나 내나요?</summary>
+        <div class="answer"><p>피부양자 자격은 소득 합계 연 2,000만 원 이하이면서 재산세 과세표준 합계가 5억 4천만 원 이하일 때 인정됩니다. 과세표준이 5억 4천만 원을 넘고 9억 원 이하이면 연 소득 1,000만 원 이하일 때만 인정되고, 9억 원을 넘으면 두 경로 모두 막힙니다. 탈락하면 지역가입자로 전환되어 이 페이지에 표시되는 월 보험료(소득분+재산분+장기요양)를 내게 됩니다.</p></div>
+      </details>
+      <details>
+        <summary>공시가격이 같으면 세금도 같은가요?</summary>
+        <div class="answer"><p>아닙니다. 같은 공시가격이라도 ① 1세대 1주택인지 ② 그 집에 실제로 거주하는지 ③ 공동명의인지 ④ 만 나이와 보유·거주기간 ⑤ 세대 소득에 따라 재산세 특례, 종부세 기본공제·세액공제, 건강보험료가 모두 달라집니다. 재산세와 종부세는 6월 1일 과세기준일 현재의 상태로 판정합니다.</p></div>
+      </details>
+      <details>
+        <summary>이 계산기에 반영되지 않은 것은 무엇인가요?</summary>
+        <div class="answer"><p>재산세 세부담상한(지방세법 제115조)과 과세표준상한제, 지역자원시설세(소방분), 종부세 세부담상한(직전연도 세액의 150%), 1세대 1주택 특례주택(상속주택·지방 저가주택 등), 부득이한 비거주 인정, 각종 감면, 공동명의 지분율이 50%가 아닌 경우, 주택 외 재산(토지·건축물)의 과세표준은 반영하지 않았습니다. 피부양자 판정은 재산세 과세표준과 소득 합계 금액으로만 하며 사업소득 유무(사업자등록, 연 500만 원 초과 사업소득)는 입력받지 않으므로, 사업소득이 있으면 국민건강보험공단에 별도로 확인해야 합니다. 2027년 종부세 공정시장가액비율은 법정 하한 70%를 가정했습니다.</p></div>
+      </details>
+    </div>
+
+    <h2 id="sources">⑤ 법령·공식 출처 및 확인일</h2>
+    <div class="source-meta">
+      <span>법령 확인일: <strong>2026-12-09</strong></span>
+      <span>종부세 개정 상태: 2026-12-02 국회 본회의 통과 · 공포 전</span>
+      <span>2027년 재산세 특례: 미확정(국회 심사 중)</span>
+    </div>
+    <div class="sources">
+      <ol>
+        <li><a href="https://www.law.go.kr/법령/지방세법/제111조" target="_blank" rel="noopener">지방세법 제111조</a>(주택의 세율), <a href="https://www.law.go.kr/법령/지방세법/제111조의2" target="_blank" rel="noopener">제111조의2</a>(1세대 1주택 특례세율) — 국가법령정보센터</li>
+        <li><a href="https://www.law.go.kr/법령/지방세법/제112조" target="_blank" rel="noopener">지방세법 제112조</a>(도시지역분), <a href="https://www.law.go.kr/법령/지방세법/제115조" target="_blank" rel="noopener">제115조</a>(세부담의 상한), <a href="https://www.law.go.kr/법령/지방세법/제151조" target="_blank" rel="noopener">제151조</a>(지방교육세)</li>
+        <li><a href="https://www.law.go.kr/법령/지방세법시행령/제109조" target="_blank" rel="noopener">지방세법 시행령 제109조</a>(공정시장가액비율) — 주택 60%, 2026년 성립분 1세대 1주택 43~45%</li>
+        <li><a href="https://www.law.go.kr/법령/종합부동산세법/제8조" target="_blank" rel="noopener">종합부동산세법 제8조</a>(과세표준), <a href="https://www.law.go.kr/법령/종합부동산세법/제9조" target="_blank" rel="noopener">제9조</a>(세율·세액공제), <a href="https://www.law.go.kr/법령/종합부동산세법/제10조" target="_blank" rel="noopener">제10조</a>(세부담의 상한)</li>
+        <li>종합부동산세법 일부개정법률안(대안, 의안번호 2223417) — 2026-12-02 제439회 국회 제14차 본회의 원안가결, 공포 전. 2027.1.1. 시행, 시행 후 납세의무 성립분부터 적용</li>
+        <li>행정안전부 「2026년 지방세제 개편안」(2026-08-26) — 1세대 1주택 재산세 세율 특례 2029년까지 연장안, 국회 제출(의안 2221926)·심사 중</li>
+        <li><a href="https://www.law.go.kr/법령/국민건강보험법/제69조" target="_blank" rel="noopener">국민건강보험법 제69조</a>(보험료) · <a href="https://www.law.go.kr/법령/국민건강보험법/제73조" target="_blank" rel="noopener">제73조</a>(보험료의 납부), 시행령 제41조·제42조·제44조·별표4, 시행규칙 제2조·별표1의2(피부양자)</li>
+        <li><a href="https://www.nhis.or.kr/nhis/policy/wbhada07910p01.do" target="_blank" rel="noopener">국민건강보험공단 — 지역가입자 부과체계</a>(재산등급별 점수·점수당 금액)</li>
+        <li>보건복지부 고시 제2025-222호 — 2026년 건강보험료율 7.19%, 장기요양보험료율 0.9448%, 월 보험료 상·하한</li>
+      <li>보건복지부 제15차 건강보험정책심의위원회(2026-09-08) — 2027년 건강보험료율 7.19%·재산 점수당 211.5원 동결</li>
+      <li>보건복지부 2026년 제5차 장기요양위원회(2026-10-30) — 2027년 장기요양보험료율 0.9994%(건강보험료 대비 13.90%)</li>
+        <li><a href="https://www.wetax.go.kr" target="_blank" rel="noopener">위택스</a> — 지방세 미리 계산 · <a href="https://www.hometax.go.kr" target="_blank" rel="noopener">국세청 홈택스</a> — 종부세 모의계산</li>
+      </ol>
+    </div>
+
+    <h3>업데이트 이력</h3>
+    <ul class="history">
+      <li><strong>2026-12-09</strong> 2027년 장기요양보험료율 0.9994%(건강보험료 대비 13.90%, 2026-10-30 장기요양위원회 의결) 반영. 2027년 시나리오의 장기요양보험료·연간 합계와 예시 수치 갱신.</li>
+      <li><strong>2026-12-08</strong> 최초 공개. 2026년 현행 재산세·건보료와 2026-12-02 통과 종부세 개정안(2027년 성립분) 반영. 2027년 재산세 특례는 유지·종료 시나리오로 분리.</li>
+    </ul>
+    <p><small>2027년 재산세 특례 연장안이 공포되거나 2027년 공정시장가액비율·거주 판정 시행령이 확정되면 이 페이지와 계산 로직을 함께 갱신하고 이 이력에 날짜와 변경 내용을 남깁니다.</small></p>
+
+    <div class="guide-links">
+      <strong>더 깊이 읽기</strong>
+      <a href="../guides/boyuse-geonbo-2027.html">공시가격 상승이 재산세·종부세·건보료·피부양자에 미치는 영향</a>
+      <a href="../guides/yangdo-2027-2029.html">2027·2028·2029년 양도소득세 개편 총정리</a>
+      <a href="../guides/">가이드 전체 보기 →</a>
+    </div>
+
+  </div><!-- /.read -->
+
+</div><!-- /.wrap -->
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="../yangdo/index.html">양도 시점 비교기</a>
+      <a href="index.html">보유세 3종</a>
+      <a href="../jeonse/index.html">전월세 판정기</a>
+      <a href="../guides/">가이드</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+    <p>하우징택스는 부동산·주거 관련 세금과 법령을 계산·정리하는 참고용 도구 모음입니다. 모든 결과는 입력한 가정에 따른 모의 계산이며 법적·세무적 효력이 없습니다.</p>
+    <p>2027년 재산세 1주택 특례는 아직 확정되지 않았습니다. 2026년 12월 2일 국회를 통과한 종합부동산세법 개정안은 공포 전이며, 공포 문안과 시행령에 따라 수치가 달라질 수 있습니다. 법령 확인일 2026-12-09.</p>
+    <p class="copy">© 2026 하우징택스 · 세무·법률 자문을 제공하지 않습니다.</p>
+  </div>
+</footer>
+
+<script src="../assets/boyuse-core.js"></script>
+<script src="../assets/boyuse.js"></script>
+</body>
+</html>

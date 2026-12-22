@@ -1,0 +1,51 @@
+User-agent: *
+Allow: /
+
+# 내부 개발 파일은 검색에 노출하지 않습니다 (netlify.toml 에서 404로도 차단)
+Disallow: /tests/
+Disallow: /scripts/
+Disallow: /README.md
+
+# 사이트 주소: https://tax.songha85.com
+Sitemap: https://tax.songha85.com/sitemap.xml
+
+# AI 검색·요약 크롤러도 차단하지 않습니다 (GEO: 생성엔진 최적화)
+# 사이트 구조 요약: https://tax.songha85.com/llms.txt
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Yeti
+Allow: /

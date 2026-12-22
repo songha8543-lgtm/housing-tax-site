@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사이트 소개 | 하우징택스</title>
+<meta name="description" content="하우징택스는 부동산·주거 세금과 법정 기준을 직접 확인하는 계산·판정 도구 모음입니다. 콘텐츠 제작 방식과 계산 근거, 한계를 안내합니다.">
+<link rel="canonical" href="https://tax.songha85.com/about.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6178204991283169" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>하우징택스</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="index.html">홈</a>
+      <a href="yangdo/index.html">양도 시점 비교기</a>
+      <a href="boyuse/index.html">보유세 3종</a>
+      <a href="jeonse/index.html">전월세 판정기</a>
+      <a href="guides/">가이드</a>
+      <a href="about.html" aria-current="page">사이트 소개</a>
+      <a href="contact.html">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap read doc">
+
+  <div class="page-head">
+    <span class="eyebrow">사이트 소개</span>
+    <h1>숫자로 확인하는 부동산 세금, 하우징택스</h1>
+    <p class="lead">부동산 세금은 조건이 조금만 달라져도 결과가 크게 바뀝니다. 하우징택스는 그 조건을 직접 넣어 보고 비교할 수 있는 계산·판정 도구를 만들고, 각 도구에 계산 근거와 한계를 함께 적어 두는 사이트입니다.</p>
+  </div>
+
+  <div class="toc">
+    <strong>이 페이지의 내용</strong>
+    <ol>
+      <li><a href="#why">무엇을 만들고 있나</a></li>
+      <li><a href="#how">콘텐츠를 만드는 방식</a></li>
+      <li><a href="#policy">운영 원칙</a></li>
+      <li><a href="#limits">한계와 면책</a></li>
+      <li><a href="#operator">운영자 정보</a></li>
+    </ol>
+  </div>
+
+  <h2 id="why">1. 무엇을 만들고 있나</h2>
+  <p>기존 계산기는 대부분 “한 시점, 한 가지 세금”만 계산합니다. 그런데 2026년 12월 2일 국회를 통과한 개정안처럼 제도가 여러 해에 걸쳐 단계적으로 바뀌면, 같은 자산이라도 <strong>어느 해에 양도하느냐</strong>가 세액을 가릅니다. 하우징택스는 이런 <strong>시점 비교</strong>와 <strong>기관 경계를 넘는 연결</strong>(재산세·종부세·건강보험료), 그리고 계산이 아닌 <strong>판정</strong>(법정 상한 초과 여부)에 초점을 맞춥니다.</p>
+  <ul>
+    <li><strong>양도 시점 비교기</strong> — 2027·2028·2029년 양도 시 양도소득세와 지방소득세 비교. <a href="yangdo/index.html">바로 이용</a></li>
+    <li><strong>2027 보유세 3종 계산기</strong> — 공시가격 하나로 재산세·종합부동산세·지역가입자 건강보험료와 피부양자 판정. <a href="boyuse/index.html">바로 이용</a></li>
+    <li><strong>전월세 갱신·전환 법정상한 판정기</strong> — 계약일 기준 전환율 상한과 5% 증액 상한, 초과액, 갱신요구권 기간 판정. <a href="jeonse/index.html">바로 이용</a></li>
+  </ul>
+
+  <h2 id="how">2. 콘텐츠를 만드는 방식</h2>
+  <p>세금 계산기는 틀린 숫자 하나로 사용자의 결정을 바꿀 수 있으므로, 다음 순서를 지킵니다.</p>
+  <ol>
+    <li><strong>법령 원문 확인</strong> — 국가법령정보센터의 조문과 부칙, 국회 의안정보시스템의 개정안 문언을 직접 대조합니다.</li>
+    <li><strong>표를 그대로 코드로 옮김</strong> — 공제율표·세율표는 법령 표의 구간을 그대로 옮기고, 임의로 단순화하지 않습니다.</li>
+    <li><strong>손계산 검산</strong> — 대표 시나리오(고가주택, 다주택자, 일반 과세, 공제 한도 등)를 손으로 계산한 값과 프로그램 결과를 비교하는 테스트를 둡니다.</li>
+    <li><strong>기준일 표시</strong> — 모든 계산 페이지에 법령 확인일과 “공포 전/시행 전” 상태를 표시합니다.</li>
+    <li><strong>변경 이력</strong> — 법령이 바뀌면 수치와 설명을 함께 고치고, 무엇이 언제 바뀌었는지 남깁니다.</li>
+  </ol>
+  <p>계산은 모두 방문자의 브라우저에서 실행되는 순수 자바스크립트로 이루어집니다. 별도의 서버가 없고, 입력값을 수집하지 않습니다.</p>
+
+  <h2 id="policy">3. 운영 원칙</h2>
+  <ul>
+    <li><strong>권유하지 않습니다.</strong> “지금 팔아야 한다”, “무조건 절세된다” 같은 표현을 쓰지 않고, 입력한 가정에 따른 숫자만 제시합니다.</li>
+    <li><strong>오인 소지를 없앱니다.</strong> 모든 결과 화면에 참고용 모의 계산이며 법적·세무적 효력이 없다는 점을 고정 표시합니다.</li>
+    <li><strong>광고와 콘텐츠를 구분합니다.</strong> 광고는 콘텐츠와 충분한 간격을 두고 배치하며, 계산 버튼이나 결과 표 바로 옆에 두지 않습니다. 광고를 클릭하도록 유도하는 문구나 배치를 쓰지 않습니다.</li>
+    <li><strong>복제하지 않습니다.</strong> 다른 사이트의 표나 설명을 그대로 옮기지 않고, 법령 원문을 인용하되 해설·예시·계산 로직은 직접 작성합니다.</li>
+  </ul>
+
+  <h2 id="limits">4. 한계와 면책</h2>
+  <p>하우징택스는 <strong>세무사·변호사 등 전문가의 자문을 대체하지 않습니다.</strong> 다음 사항은 각 도구에 반영되지 않았거나 일부만 반영되어 있습니다.</p>
+  <ul>
+    <li>공동명의·지분 안분, 상속·증여 취득가액, 분양권·조합원입주권, 부담부증여</li>
+    <li>여러 감면의 중복 적용, 지방소득세·취득세 감면, 세부담상한</li>
+    <li>거주 사실 입증, 필요경비 인정 범위 등 사실관계 판단</li>
+    <li>공포 전 개정안과 아직 확정되지 않은 시행령 사항</li>
+    <li>2027년 재산세 1주택 특례(세율·공정시장가액비율)의 연장 여부 — 확정 전이므로 유지·종료 두 시나리오로만 제시</li>
+  </ul>
+  <p>이 사이트의 정보를 이용해 내린 결정과 그 결과에 대한 책임은 이용자에게 있습니다. 신고·납부 전에는 반드시 국세청 홈택스의 모의계산과 세무 전문가 확인을 거치시기 바랍니다.</p>
+
+  <h2 id="operator">5. 운영자 정보</h2>
+  <table class="data">
+    <tbody>
+      <tr><th scope="row">사이트명</th><td>하우징택스 (Housing Tax)</td></tr>
+      <tr><th scope="row">운영 형태</th><td>개인 운영 · 무료 정보 제공(광고 수익 운영)</td></tr>
+      <tr><th scope="row">운영자</th><td>하우징택스 운영팀</td></tr>
+      <tr><th scope="row">문의</th><td><a href="contact.html">문의 페이지</a>의 문의 폼으로 받습니다 (이메일 주소는 공개하지 않습니다)</td></tr>
+      <tr><th scope="row">법령 확인일</th><td>2026-12-09</td></tr>
+    </tbody>
+  </table>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="index.html">홈</a>
+      <a href="yangdo/index.html">양도 시점 비교기</a>
+      <a href="boyuse/index.html">보유세 3종</a>
+      <a href="jeonse/index.html">전월세 판정기</a>
+      <a href="guides/">가이드</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="contact.html">문의</a>
+    </nav>
+    <p>하우징택스는 부동산·주거 관련 세금과 법령을 계산·정리하는 참고용 도구 모음입니다. 모든 결과는 입력한 가정에 따른 모의 계산이며 법적·세무적 효력이 없습니다.</p>
+    <p class="copy">© 2026 하우징택스 · 세무·법률 자문을 제공하지 않습니다.</p>
+  </div>
+</footer>
+
+</body>
+</html>

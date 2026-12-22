@@ -1,0 +1,8 @@
+# ads.txt — Google AdSense 게시자 인증 파일
+#
+# 게시자 ID: pub-6178204991283169 (ca-pub-6178204991283169)
+# 사이트 루트(예: https://tax.songha85.com/ads.txt)에서 바로 열려야 합니다.
+#
+# 형식: <광고 시스템 도메인>, <게시자 ID>, <관계>, <인증 기관 ID>
+
+google.com, pub-6178204991283169, DIRECT, f08c47fec0942fa0

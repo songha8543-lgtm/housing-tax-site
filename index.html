@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하우징택스 — 부동산 세금·법령 계산 도구</title>
+<meta name="description" content="양도소득세 시점 비교, 2027 보유세 3종(재산세·종부세·건강보험료), 전월세 갱신·전환 법정상한 판정을 한곳에서. 공개된 법령과 2026년 12월 2일 국회 통과 개정안(공포 전)을 반영한 참고용 계산·판정 도구입니다.">
+<meta name="naver-site-verification" content="78988536628fe3cdcabd0e3526ad41e8e35f49e6" />
+<link rel="canonical" href="https://tax.songha85.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="하우징택스 — 부동산 세금·법령 계산 도구">
+<meta property="og:description" content="양도 시점별 양도소득세 비교, 보유세 3종, 전월세 법정상한 판정을 한곳에서.">
+<meta property="og:url" content="https://tax.songha85.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://tax.songha85.com/#organization",
+  "name": "하우징택스 운영팀",
+  "url": "https://tax.songha85.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://tax.songha85.com/assets/favicon.svg"
+  },
+  "description": "부동산·주거 관련 세금과 법령 기준을 계산·정리하는 참고용 도구 모음 하우징택스의 운영팀입니다. 공개된 법령 조문과 국세청 안내를 기준으로 계산식을 만들고, 페이지마다 근거 조문과 확인일을 밝힙니다."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://tax.songha85.com/#website",
+  "url": "https://tax.songha85.com/",
+  "name": "하우징택스",
+  "description": "양도소득세 시점 비교, 2027 보유세 3종(재산세·종합부동산세·건강보험료), 전월세 갱신·전환 법정상한 판정을 한곳에서 확인하는 참고용 계산 도구 모음입니다.",
+  "inLanguage": "ko",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://tax.songha85.com/#organization",
+    "name": "하우징택스 운영팀",
+    "url": "https://tax.songha85.com/"
+  }
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6178204991283169" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>하우징택스</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="index.html" aria-current="page">홈</a>
+      <a href="yangdo/index.html">양도 시점 비교기</a>
+      <a href="boyuse/index.html">보유세 3종</a>
+      <a href="jeonse/index.html">전월세 판정기</a>
+      <a href="guides/">가이드</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="contact.html">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <!-- ===================== 히어로 ===================== -->
+  <section class="hero">
+    <span class="hero-badge"><span class="dot" aria-hidden="true"></span>법령 확인일 2026-12-09 · 2026-12-02 국회 통과 개정안 반영</span>
+    <h1><span>부동산 세금·전월세 상한</span><span class="hero-em">내 조건으로 확인하세요</span></h1>
+    <p class="hero-lead">양도세, 보유 비용, 전월세 갱신 조건이 궁금하다면 아래에서 골라 계산해 보세요.</p>
+    <ul class="trust-row">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        입력값 서버 전송·저장 없음
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        회원가입·로그인 없음
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        공개 법령·국세청 안내 기준
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===================== 도구 카드 ===================== -->
+  <div class="tool-head">
+    <h2 id="tools">무엇이 궁금하세요?</h2>
+    <span class="tool-head__meta">3개 도구 · 모두 무료</span>
+  </div>
+
+  <div class="tool-grid">
+
+    <a class="tool-card tool-card--yangdo" href="yangdo/index.html">
+      <span class="tool-card__top">
+        <span class="tool-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v16h18"/><path d="M6.5 15.5l4.2-4.6 3.1 3 5.2-6"/></svg>
+        </span>
+        <span class="badge badge--live">양도소득세</span>
+      </span>
+      <h3>언제 팔면 양도세가 얼마나 나올까?</h3>
+      <p><strong>2027·2028·2029년</strong>에 팔 때의 양도소득세와 지방소득세를 한눈에 비교하세요.</p>
+      <span class="tool-chips">
+        <span class="chip">2027·2028·2029 비교</span>
+        <span class="chip">장기거주 공제</span>
+        <span class="chip">다주택 중과</span>
+      </span>
+      <span class="tool-cta">양도 시점 비교하기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </span>
+    </a>
+
+    <a class="tool-card tool-card--boyuse" href="boyuse/index.html" id="holding">
+      <span class="tool-card__top">
+        <span class="tool-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.6 12 3.5l8.5 7.1"/><path d="M6 9.4V20h12V9.4"/><path d="M10 20v-5h4v5"/></svg>
+        </span>
+        <span class="badge badge--live">보유세·건보료</span>
+      </span>
+      <h3>집을 보유하면 매년 얼마나 들까?</h3>
+      <p>공시가격을 바탕으로 <strong>재산세·종부세·지역가입자 건강보험료</strong>와 피부양자 자격을 확인하세요.</p>
+      <span class="tool-chips">
+        <span class="chip">재산세·종부세·건보료</span>
+        <span class="chip">피부양자 판정</span>
+        <span class="chip">특례 유지·종료</span>
+      </span>
+      <span class="tool-cta">보유 비용 계산하기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </span>
+    </a>
+
+    <a class="tool-card tool-card--jeonse" href="jeonse/index.html" id="jeonse">
+      <span class="tool-card__top">
+        <span class="tool-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15.5" r="4"/><path d="M11 12.4 20 3.5"/><path d="m16.4 7.1 2.6 2.6"/></svg>
+        </span>
+        <span class="badge badge--live">전월세 갱신·전환</span>
+      </span>
+      <h3>이 갱신 조건, 법정 상한을 넘을까?</h3>
+      <p>기존과 새 보증금·월세를 넣으면 <strong>전환율과 증액 상한</strong>을 넘는지, 초과액이 얼마인지 확인할 수 있어요.</p>
+      <span class="tool-chips">
+        <span class="chip">월세 전환율 상한 5.25%</span>
+        <span class="chip">5% 증액 상한</span>
+        <span class="chip">갱신요구권 기간</span>
+      </span>
+      <span class="tool-cta">내 조건으로 확인하기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </span>
+    </a>
+
+  </div>
+
+  <div class="notice">
+    <strong>참고용 모의 계산입니다.</strong> 이 사이트의 모든 결과는 공개된 법령과 국세청 안내를 바탕으로 한 추정치이며 <strong>법적·세무적 효력이 없습니다.</strong> 2026년 12월 2일 국회를 통과한 개정안은 공포 전으로, 공포 문안과 시행령에 따라 수치가 달라질 수 있습니다. 매도·매수 시점이나 절세 방법을 권유하지 않습니다.
+  </div>
+
+  <!-- ===================== 세 도구의 연결 ===================== -->
+  <section class="section">
+    <div class="section-head">
+      <p class="section-kicker">Three moments</p>
+      <h2>세 도구는 이렇게 이어집니다</h2>
+      <p class="desc">집과 관련된 판단은 대개 세 시점에 갈립니다. 하우징택스는 이 세 지점에서 “숫자로 확인할 수 있는 것”만 도구로 만들고, 법령이 확정되지 않은 부분은 단정하지 않고 시나리오로 나누어 보여 줍니다.</p>
+    </div>
+    <div class="info-grid">
+      <article class="info-card">
+        <span class="info-icon">01</span>
+        <h3>팔 때 — 언제 팔까</h3>
+        <p>공제 구조가 보유기간에서 거주기간으로 옮겨 가고, 다주택 중과 가산도 해마다 달라집니다. 같은 집, 같은 가격이면 세 시점을 나란히 놓고 봅니다.</p>
+        <span class="info-stat">3개년 비교</span>
+      </article>
+      <article class="info-card">
+        <span class="info-icon">02</span>
+        <h3>갖고 있을 때 — 매년 얼마</h3>
+        <p>재산세 위에 종합부동산세가, 그 위에 건강보험료가 연쇄로 붙습니다. 세금만 보다 놓치기 쉬운 건보료와 피부양자 판정까지 한 표에 담았습니다.</p>
+        <span class="info-stat">3종 연쇄</span>
+      </article>
+      <article class="info-card">
+        <span class="info-icon">03</span>
+        <h3>세 들어 살 때 — 이 조건이 상한일까</h3>
+        <p>월세 전환율 상한과 5% 증액 상한은 서로 다른 규칙입니다. 한쪽만 보면 놓치는 초과분을 두 상한으로 따로 판정합니다.</p>
+        <span class="info-stat">2개 상한</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== 왜 시점 비교인가 ===================== -->
+  <section class="section">
+    <div class="section-head">
+      <p class="section-kicker">Why timing</p>
+      <h2>왜 “언제 팔까”를 숫자로 비교하나</h2>
+    </div>
+    <div class="panel">
+      <p>2026년 12월 2일 국회를 통과한 소득세법 개정안으로 주택 양도소득세의 공제 구조가 <strong>보유기간 중심에서 거주기간 중심으로</strong> 바뀝니다. 같은 집, 같은 가격이라도 <strong>어느 해에 파느냐에 따라 세액이 수백만 원에서 수천만 원까지 달라질 수 있습니다.</strong></p>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step__year">2027년</span>
+          <p class="step__title">현행 공제 유지</p>
+          <p class="step__body">보유 연 4% + 거주 연 4%. 다주택 중과 가산 5%p·10%p.</p>
+        </div>
+        <div class="step">
+          <span class="step__year">2028년</span>
+          <p class="step__title">거주 중심 전환</p>
+          <p class="step__body">보유 연 2% + 거주 연 6%. 다주택 중과 가산 10%p·15%p.</p>
+        </div>
+        <div class="step">
+          <span class="step__year">2029년</span>
+          <p class="step__title">거주 단일 공제</p>
+          <p class="step__body">거주 연 8%만 반영. 다주택 중과 가산 20%p·30%p.</p>
+        </div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat"><b>250만 → 2,500만 원</b><span>1세대 1주택 기본공제(거주 10년·30억 이하)</span></div>
+        <div class="stat"><b>최대 80%</b><span>2029년 이후 1세대 1주택 거주 공제율</span></div>
+        <div class="stat"><b>20%p / 30%p</b><span>2029년 다주택 중과 가산(2주택 / 3주택 이상)</span></div>
+      </div>
+
+      <details class="fold" style="margin-top:18px;margin-bottom:0">
+        <summary>공제율과 중과 가산은 어떻게 바뀌나</summary>
+        <div class="fold__body">
+          <p>2027년까지는 지금의 장기보유특별공제(보유 연 4% + 거주 연 4%)가 유지되지만, 2028년에는 보유 공제가 절반(연 2%)으로 줄고 거주 공제가 연 6%로 늘어나며, 2029년부터는 거주기간만으로 공제율이 정해집니다.</p>
+          <p>여기에 조정대상지역 다주택 중과 가산세율이 2027년 5%p·10%p, 2028년 10%p·15%p로 한시 완화되었다가 2029년에 20%p·30%p로 돌아갑니다. 그래서 같은 집이라도 양도 연도에 따라 세액 차이가 크게 벌어질 수 있습니다.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===================== 하는 것 / 하지 않는 것 ===================== -->
+  <section class="section">
+    <div class="section-head">
+      <p class="section-kicker">Scope</p>
+      <h2>이 사이트가 하는 것과 하지 않는 것</h2>
+    </div>
+    <div class="two-col">
+      <article class="info-card">
+        <span class="info-icon" aria-hidden="true" style="background:var(--green-tint);color:#0b7a5a">✓</span>
+        <h3>하는 것</h3>
+        <ul class="checklist">
+          <li>공개된 법령 조문과 국세청 안내를 기준으로 계산식을 만들고, 페이지마다 근거 조문과 확인일을 밝힙니다.</li>
+          <li>대표 시나리오를 손으로 검산하고, 계산 결과가 법령 표와 일치하는지 테스트로 확인합니다.</li>
+          <li>법령이 바뀌면 계산 로직과 안내 문구를 함께 갱신하고 변경 이력을 남깁니다.</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <span class="info-icon" aria-hidden="true" style="background:var(--danger-tint);color:#c2333a">✕</span>
+        <h3>하지 않는 것</h3>
+        <ul class="checklist checklist--no">
+          <li>개별 사안에 대한 세무·법률 자문이나 대리 신고. 결과를 근거로 한 신고는 세무사 등 전문가와 확인하세요.</li>
+          <li>“무조건 절세”, “지금 팔아야 한다” 같은 단정적 권유. 이 사이트는 숫자만 제시합니다.</li>
+          <li>회원가입, 입력값 수집, 계산 결과의 서버 저장. 계산은 전부 브라우저에서 끝납니다.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== 확인할 것 · 이력 ===================== -->
+  <section class="section">
+    <div class="section-head">
+      <p class="section-kicker">Before you read the numbers</p>
+      <h2>결과를 읽기 전에</h2>
+    </div>
+
+    <details class="fold">
+      <summary>계산 결과를 읽을 때 확인할 것</summary>
+      <div class="fold__body">
+        <ul>
+          <li><strong>양도일 기준</strong>입니다. 계약일이 아니라 원칙적으로 잔금을 청산한 날(등기를 먼저 하면 등기접수일)에 적용되는 법령으로 계산합니다.</li>
+          <li><strong>세 시점의 집값이 같다고 가정</strong>합니다. 시장 가격은 아무도 예측할 수 없으므로, 이 사이트는 “같은 가격이면 세금이 얼마인지”만 보여줍니다.</li>
+          <li><strong>개별 예외는 반영하지 못합니다.</strong> 공동명의, 상속·증여 취득, 분양권·입주권, 각종 감면의 중복, 지방세 감면 등은 세액을 크게 바꿀 수 있습니다.</li>
+          <li><strong>공포 전 개정안</strong>을 반영한 항목이 있습니다. 페이지 상단의 기준일과 법령 상태 표시를 먼저 확인하세요.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="fold">
+      <summary>업데이트 이력</summary>
+      <div class="fold__body">
+        <ul class="timeline">
+          <li><strong>2026-12-08</strong> 2027 보유세 3종 계산기, 전월세 갱신·전환 법정상한 판정기 공개. 세 도구 모두 이용 가능.</li>
+          <li><strong>2026-12-08</strong> 사이트 공개. 양도 시점 비교기(2027·2028·2029년) 1차 오픈.</li>
+          <li><strong>다음 예정</strong> 2027년 재산세 특례 연장안 확정 시 보유세 계산 갱신, 기준금리 변경 시 전월세 판정기 갱신.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <!-- ===================== 가이드 ===================== -->
+  <section class="section" id="guides">
+    <div class="section-head">
+      <p class="section-kicker">Guides</p>
+      <h2>세금·법령 핵심 가이드</h2>
+      <p class="desc">계산기 뒤에 있는 법령 구조를 글로 정리했습니다. 매주 1편씩 새 가이드를 올리고, 숫자가 왜 그렇게 나오는지 확인한 뒤 해당 계산기에서 내 조건을 넣어 직접 계산해 볼 수 있습니다.</p>
+    </div>
+    <!-- guides:latest:start -->
+    <div class="guide-cards">
+      <a class="guide-card" href="guides/yangdo-1house-12eok.html" data-guide="yangdo-1house-12eok">
+        <span class="guide-card__tag">양도소득세</span>
+        <h3>1세대 1주택 12억 초과 양도세 계산법과 장기보유특별공제 80% 요건</h3>
+        <p>12억 초과 고가주택의 과세대상 양도차익 안분 공식, 표2(보유 40%+거주 40%)의 세 가지 요건, 거주 2년 미만일 때 표1로 떨어지는 구조를 사례로 검산합니다.</p>
+        <span class="guide-card__meta">2026-12-17 작성</span>
+        <span class="guide-card__cta">가이드 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="guide-card" href="guides/yangdo-2027-2029.html" data-guide="yangdo-2027-2029">
+        <span class="guide-card__tag">양도소득세</span>
+        <h3>2027·2028·2029년 양도소득세 개편 총정리</h3>
+        <p>장기거주 소득공제 전환, 기본공제 2,500만 원, 다주택 중과 한시 완화를 연도별 표와 사례로 비교합니다.</p>
+        <span class="guide-card__meta">2026-12-08 작성 · 2026-12-10 수정</span>
+        <span class="guide-card__cta">가이드 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="guide-card" href="guides/boyuse-geonbo-2027.html" data-guide="boyuse-geonbo-2027">
+        <span class="guide-card__tag">보유세·건강보험료</span>
+        <h3>공시가격 상승이 재산세·종부세·건보료·피부양자에 미치는 영향</h3>
+        <p>공시가격 하나가 세 제도에 서로 다른 경로로 번지는 구조와 피부양자 탈락 기준을 2027년 기준으로 정리했습니다.</p>
+        <span class="guide-card__meta">2026-12-08 작성 · 2026-12-10 수정</span>
+        <span class="guide-card__cta">가이드 읽기 <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <p class="section-more"><a class="guide-more" href="guides/index.html">가이드 전체 보기 (4편) <span aria-hidden="true">→</span></a></p>
+<!-- guides:latest:end -->
+  </section>
+
+  <div class="quick">
+    <p class="quick__text"><strong>지금 숫자로 확인해 보세요</strong>계산은 즉시, 입력값은 저장되지 않습니다.</p>
+    <div class="quick-links">
+      <a href="yangdo/index.html">양도 시점 비교</a>
+      <a href="boyuse/index.html">보유세 3종</a>
+      <a href="jeonse/index.html">전월세 상한</a>
+    </div>
+  </div>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <a href="index.html">홈</a>
+      <a href="yangdo/index.html">양도 시점 비교기</a>
+      <a href="boyuse/index.html">보유세 3종</a>
+      <a href="jeonse/index.html">전월세 판정기</a>
+      <a href="guides/">가이드</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="contact.html">문의</a>
+    </nav>
+    <p>하우징택스는 부동산·주거 관련 세금과 법령을 계산·정리하는 참고용 도구 모음입니다. 모든 결과는 입력한 가정에 따른 모의 계산이며 법적·세무적 효력이 없습니다.</p>
+    <p>2026년 12월 2일 국회를 통과한 소득세법·조세특례제한법 개정안은 공포 전이며, 공포 문안과 시행령에 따라 수치가 달라질 수 있습니다. 법령 확인일 2026-12-09.</p>
+    <p class="copy">© 2026 하우징택스 · 세무·법률 자문을 제공하지 않습니다.</p>
+  </div>
+</footer>
+
+</body>
+</html>
